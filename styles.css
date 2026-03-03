@@ -1,5 +1,4 @@
 :root {
-  /* Color Palette */
   --color-bg-primary: #0a0a0f;
   --color-bg-secondary: #151520;
   --color-bg-tertiary: #1e1b4b;
@@ -12,11 +11,9 @@
   --color-text-secondary: #e5e7eb;
   --color-text-muted: #9ca3af;
 
-  /* Typography */
   --font-heading: "Outfit", sans-serif;
   --font-body: "Inter", sans-serif;
 
-  /* Spacing */
   --spacing-xs: 0.5rem;
   --spacing-sm: 1rem;
   --spacing-md: 1.5rem;
@@ -25,19 +22,16 @@
   --spacing-2xl: 4rem;
   --spacing-3xl: 6rem;
 
-  /* Border Radius */
   --radius-sm: 0.5rem;
   --radius-md: 1rem;
   --radius-lg: 1.5rem;
   --radius-full: 9999px;
 
-  /* Shadows */
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
   --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.2);
   --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.3);
   --shadow-glow: 0 0 20px rgba(124, 58, 237, 0.3);
 
-  /* Transitions */
   --transition-fast: 150ms ease;
   --transition-base: 250ms ease;
   --transition-slow: 350ms ease;
@@ -61,7 +55,6 @@ body {
   overflow-x: hidden;
 }
 
-/* Typography */
 h1,
 h2,
 h3,
@@ -89,14 +82,12 @@ a {
   color: inherit;
 }
 
-/* Container */
 .container {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 var(--spacing-lg);
 }
 
-/* Header */
 .header {
   position: fixed;
   top: 0;
@@ -116,7 +107,6 @@ a {
   align-items: center;
 }
 
-/* Ensure nav items don't have extra margins */
 .nav-container .logo,
 .nav-container .burger-menu {
   margin: 0;
@@ -227,7 +217,6 @@ a {
   font-size: 0.95rem;
 }
 
-/* Hero Section */
 .hero {
   min-height: 100vh;
   display: flex;
@@ -404,7 +393,6 @@ a {
   transform: rotate(45deg);
 }
 
-/* Section */
 .section {
   padding: var(--spacing-3xl) 0;
   position: relative;
@@ -435,7 +423,6 @@ a {
   border-radius: var(--radius-full);
 }
 
-/* About Section */
 .about-content {
   max-width: 800px;
   margin: 0 auto;
@@ -475,7 +462,6 @@ a {
   color: var(--color-purple-lighter);
 }
 
-/* Skills Section */
 .skills {
   background: var(--color-bg-secondary);
 }
@@ -541,7 +527,6 @@ a {
   color: var(--color-purple-primary);
 }
 
-/* Projects Section */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -616,7 +601,6 @@ a {
   color: var(--color-text-primary);
 }
 
-/* Contact Section */
 .contact {
   background: var(--color-bg-secondary);
 }
@@ -683,7 +667,6 @@ a {
   color: var(--color-text-muted);
 }
 
-/* Footer */
 .footer {
   padding: var(--spacing-xl) 0;
   text-align: center;
@@ -691,7 +674,6 @@ a {
   color: var(--color-text-muted);
 }
 
-/* Modals */
 .modal {
   position: fixed;
   inset: 0;
@@ -836,7 +818,6 @@ a {
   width: 100%;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .hero {
     min-height: 90vh;
@@ -862,7 +843,6 @@ a {
   }
 }
 
-/* Competency Sections (BUT pages) */
 .competency-section {
   padding: var(--spacing-3xl) 0;
 }
@@ -964,7 +944,6 @@ a {
   border-right: 2px solid rgba(124, 58, 237, 0.2);
 }
 
-/* Evidence Section */
 .evidence-section {
   margin-top: var(--spacing-2xl);
   padding: var(--spacing-xl);
@@ -1017,7 +996,6 @@ a {
   transform: scale(1.02);
 }
 
-/* Responsive adjustments for competency tables */
 @media (max-width: 1024px) {
   .table-container {
     padding: var(--spacing-sm);
@@ -1058,7 +1036,6 @@ a {
   }
 }
 
-/* Text color utilities for competency tables */
 .text-red {
   color: #ef4444;
   font-weight: 600;
@@ -1074,7 +1051,6 @@ a {
   font-weight: 600;
 }
 
-/* Evidence images - limit size */
 .evidence-grid img,
 .evidence-grid-fixed img {
   max-width: 400px;
@@ -1092,7 +1068,6 @@ a {
   font-style: italic;
 }
 
-/* Scrollbar */
 ::-webkit-scrollbar {
   width: 10px;
 }

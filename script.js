@@ -1,4 +1,3 @@
-// Mobile Menu Toggle
 const burgerMenu = document.getElementById('burgerMenu');
 const mobileMenu = document.getElementById('mobileMenu');
 const menuLinks = document.querySelectorAll('.menu-link');
@@ -9,7 +8,6 @@ burgerMenu.addEventListener('click', () => {
     document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
 });
 
-// Close menu when clicking on a link
 menuLinks.forEach(link => {
     link.addEventListener('click', () => {
         burgerMenu.classList.remove('active');
@@ -19,7 +17,6 @@ menuLinks.forEach(link => {
 });
 
 
-// Close menu when clicking outside
 document.addEventListener('click', (e) => {
     if (mobileMenu.classList.contains('active') && 
         !mobileMenu.contains(e.target) && 
@@ -30,7 +27,6 @@ document.addEventListener('click', (e) => {
     }
 });
 
-// Project Modals
 const projectCards = document.querySelectorAll('.project-card');
 const modals = document.querySelectorAll('.modal');
 const modalCloses = document.querySelectorAll('.modal-close');
@@ -47,7 +43,6 @@ projectCards.forEach(card => {
     });
 });
 
-// Close modal functions
 function closeModal(modal) {
     modal.classList.remove('active');
     document.body.style.overflow = '';
@@ -67,7 +62,6 @@ modalOverlays.forEach(overlay => {
     });
 });
 
-// Close modal with Escape key
 document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
         modals.forEach(modal => {
@@ -78,7 +72,6 @@ document.addEventListener('keydown', (e) => {
     }
 });
 
-// Download buttons (placeholders for now)
 const downloadButtons = document.querySelectorAll('.btn-download');
 downloadButtons.forEach(btn => {
     btn.addEventListener('click', () => {
@@ -87,7 +80,6 @@ downloadButtons.forEach(btn => {
     });
 });
 
-// Smooth scrolling for anchor links
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
         e.preventDefault();
@@ -105,7 +97,6 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
-// Scroll animations
 const observerOptions = {
     threshold: 0.1,
     rootMargin: '0px 0px -50px 0px'
@@ -120,7 +111,6 @@ const observer = new IntersectionObserver((entries) => {
     });
 }, observerOptions);
 
-// Observe elements for fade-in animation
 document.addEventListener('DOMContentLoaded', () => {
     const elements = document.querySelectorAll('.skill-category, .project-card, .contact-card');
     
