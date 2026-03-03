@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bachelor Universitaire de Technologie (BUT) 2 - Nolan Savatier</title>
+    <meta name="description" content="Compétences acquises en deuxième année de Bachelor Universitaire de Technologie (BUT) Informatique">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header with Burger Menu -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">Portfolio</a>
+            <button class="burger-menu" id="burgerMenu" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+        <div class="mobile-menu" id="mobileMenu">
+            <ul class="menu-links">
+                <li><a href="index.html" class="menu-link">Accueil</a></li>
+                <li><a href="index.html#about" class="menu-link">À propos</a></li>
+                <li><a href="index.html#skills" class="menu-link">Compétences</a></li>
+                <li><a href="index.html#projects" class="menu-link">Projets</a></li>
+                <li><a href="index.html#contact" class="menu-link">Contact</a></li>
+                <li class="menu-divider"></li>
+                <li><a href="but1.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 1</a></li>
+                <li><a href="but2.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 2</a></li>
+                <li><a href="but3.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 3</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="min-height: 60vh;">
+        <div class="hero-background"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">BUT 2 - Niveau 2</span>
+                </h1>
+                <p class="hero-subtitle">Deuxième année de Bachelor Universitaire de Technologie Informatique</p>
+                <p class="hero-description">
+                    Niveau 2 : Maîtrise approfondie des compétences - De l'exigence à l'application complète
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétence 1 -->
+    <section class="section competency-section">
+        <div class="container">
+            <h2 class="competency-title">Compétence 1 : Réaliser un développement d'application</h2>
+            <p class="competency-subtitle">Niveau 2 : Partir des exigences et aller jusqu'à une application complète</p>
+            
+            <div class="table-container">
+                <table class="competency-table">
+                    <thead>
+                        <tr>
+                            <th>AC</th>
+                            <th class="status-not-acquired">Non Acquis</th>
+                            <th class="status-in-progress">En cours d'Acquisition</th>
+                            <th class="status-acquired">Acquis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="ac-label">AC 1 : Élaborer et implémenter les spécifications fonctionnelles et non fonctionnelles</td>
+                            <td>• Confusion entre interface et règle métier.<br>
+                                • Incapacité à identifier les acteurs.<br>
+                                • Ignore les contraintes techniques (OS).</td>
+                            <td>• <span class="text-orange">Liste les fonctions sans aucune priorité.</span><br>
+                                • <span class="text-orange">Oublie les cas limites d'utilisation.</span><br>
+                                • Absence de critères d'acceptation clairs.</td>
+                            <td>• Rédige des User Stories exhaustives.<br>
+                                • Formalise les contraintes chiffrées.<br>
+                                • <span class="text-green">Dossier validé formellement par le client.</span></td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 2 : Appliquer des principes d'accessibilité et d'ergonomie</td>
+                            <td>• Choix visuels rendant le texte illisible.<br>
+                                • Navigation bloquante ou impasses.<br>
+                                • Absence de validation des formulaires.</td>
+                            <td>• Design incohérent entre les pages.<br>
+                                • <span class="text-orange">Interface non responsive (mobile).</span><br>
+                                • Messages d'erreur purement techniques.</td>
+                            <td>• <span class="text-green">Charte graphique et standards accessibilité.</span><br>
+                                • Parcours utilisateur fluide (UX).<br>
+                                • <span class="text-green">Gestion intuitive des retours (feedbacks).</span></td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 3 : Adopter de bonnes pratiques de conception et de programmation</td>
+                            <td>• Code monolithique (un seul fichier).<br>
+                                • Nommage des variables non significatif.<br>
+                                • Absence de gestion de version (Git).</td>
+                            <td>• Utilise des objets avec un fort couplage.<br>
+                                • <span class="text-orange">Commits Git rares ou messages flous.</span><br>
+                                • Documentation non normalisée.</td>
+                            <td>• <span class="text-green">Architecture modulaire (SOLID, MVC).</span><br>
+                                • <span class="text-green">Usage de Git Flow et commits atomiques.</span><br>
+                                • Code auto-documenté et Javadoc complète.</td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 4 : Vérifier et valider la qualité de l'application par les tests</td>
+                            <td>• Le test se limite à la compilation.<br>
+                                • Ignore la notion de bug reproductible.<br>
+                                • Teste uniquement le chemin idéal.</td>
+                            <td>• <span class="text-orange">Tests unitaires sur les cas simples.</span><br>
+                                • <span class="text-orange">Pas de simulation (Mocks) de base de données.</span><br>
+                                • Dépendance excessive aux tests manuels.</td>
+                            <td>• Stratégie de tests couvrant 70% du métier.<br>
+                                • Automatise les tests d'intégration.<br>
+                                • <span class="text-green">Rapport de tests prouvant la robustesse.</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+            <div class="evidence-section">
+                <h3 class="evidence-title">📁 Preuves</h3>
+                
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Backlog et User Stories (AC1)</h4>
+                <p class="evidence-description">Backlog produit complet listant toutes les fonctionnalités sous forme de User Stories, avec priorisation et critères d'acceptation.</p>
+                <div class="evidence-grid">
+                    <img src="assets/images/Backlog.png" alt="Backlog du projet avec User Stories" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                </div>
+
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Maquettes UI/UX Responsive (AC2)</h4>
+                <p class="evidence-description">Maquettes Figma montrant l'interface utilisateur responsive, adaptée aussi bien au desktop qu'au mobile, avec une attention particulière à l'ergonomie.</p>
+                <div class="evidence-grid-fixed">
+                    <img src="assets/images/Figma.png" alt="Maquette Figma principale" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                    <img src="assets/images/Figma_Login.jpg" alt="Maquette page de connexion" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                    <img src="assets/images/Figma_Signalement.jpg" alt="Maquette formulaire de signalement" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                    <img src="assets/images/Figma_Pizza.png" alt="Maquette interface Pizza" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                    <img src="assets/images/Figma_Pizza2.png" alt="Maquette responsive mobile" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                </div>
+
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Architecture MVC (AC3)</h4>
+                <p class="evidence-description">Arborescence du projet suivant le pattern Modèle-Vue-Contrôleur (MVC), garantissant une séparation claire des responsabilités et une maintenabilité optimale.</p>
+                <div class="evidence-grid">
+                    <img src="assets/images/Arborescence_MVC.png" alt="Arborescence du projet suivant le pattern MVC" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md); max-width: 300px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétence 2 -->
+    <section class="section competency-section" style="background: var(--color-bg-secondary);">
+        <div class="container">
+            <h2 class="competency-title">Compétence 2 : Optimiser des applications</h2>
+            <p class="competency-subtitle">Niveau 2 : Sélectionner les algorithmes adéquats pour répondre à un problème donné</p>
+            
+            <div class="table-container">
+                <table class="competency-table">
+                    <thead>
+                        <tr>
+                            <th>AC</th>
+                            <th class="status-not-acquired">Non Acquis</th>
+                            <th class="status-in-progress">En cours d'Acquisition</th>
+                            <th class="status-acquired">Acquis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="ac-label">AC 1 : Choisir des structures de données complexes adaptées au problème</td>
+                            <td>• Utilise des tableaux fixes pour tout usage.<br>
+                                • Ne connaît pas les types abstraits.<br>
+                                • Choix de types inadaptés.</td>
+                            <td>• <span class="text-orange">Emploie des List/Map sans connaître le coût.</span><br>
+                                • Utilisation de boucles imbriquées inutiles.<br>
+                                • Ne sait pas quand utiliser un Set.</td>
+                            <td>• Justifie le choix par la complexité (O(n)).<br>
+                                • <span class="text-green">Mise en œuvre de structures personnalisées.</span><br>
+                                • <span class="text-green">Optimise la RAM pour les volumes massifs.</span></td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 2 : Utiliser des techniques algorithmiques adaptées pour des problèmes complexes</td>
+                            <td>• Solutions "Force Brute" systématiques.<br>
+                                • <span class="text-red">Incapable de décomposer un problème.</span><br>
+                                • Ne connaît aucun algorithme de tri standard.</td>
+                            <td>• Applique des algos complexes sans les régler.<br>
+                                • Ne sait pas mesurer le temps d'exécution.<br>
+                                • <span class="text-orange">Absence de gestion des cas limites.</span></td>
+                            <td>• <span class="text-green">Implémente des méthodes d'IA ou d'optimisation.</span><br>
+                                • Adapte l'algo pour respecter un temps contraint.<br>
+                                • <span class="text-green">Analyse comparative de plusieurs approches.</span></td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 3 : Comprendre les enjeux et moyens de sécurisation des données et du code</td>
+                            <td>• Mots de passe stockés en clair partout.<br>
+                                • Code exposé aux injections SQL par défaut.<br>
+                                • Ignore les vulnérabilités web (OWASP).</td>
+                            <td>• Utilise la sécurité sans comprendre les concepts.<br>
+                                • <span class="text-orange">Validation uniquement côté client.</span><br>
+                                • <span class="text-orange">Ne surveille pas les logs pour les intrusions.</span></td>
+                            <td>• <span class="text-green">Cryptographie robuste (AES, RSA) intégrée.</span><br>
+                                • Sécurisation "By Design" dès la conception.<br>
+                                • Durcissement (hardening) de la configuration.</td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 4 : Évaluer l'impact environnemental et sociétal des solutions proposées</td>
+                            <td>• Ignore l'impact énergétique du logiciel.<br>
+                                • Produit du code sollicitant le CPU à 100%.<br>
+                                • Aucun souci de la durabilité du matériel.</td>
+                            <td>• <span class="text-orange">Connaît la théorie Green IT sans la mesurer.</span><br>
+                                • <span class="text-orange">Ne libère pas correctement les ressources.</span><br>
+                                • N'envisage pas la compatibilité matériel ancien.</td>
+                            <td>• Optimisation prouvée CPU/RAM/Réseau.<br>
+                                • Analyse d'impact sociétal et éthique rédigée.<br>
+                                • <span class="text-green">Choix technologiques bas-carbone justifiés.</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="evidence-section">
+                <h3 class="evidence-title">📁 Preuves</h3>
+                
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Algorithme optimisé (AC2)</h4>
+                <p class="evidence-description">Implémentation d'un algorithme complexe optimisé pour réduire la complexité temporelle, avec analyse des performances et choix justifiés des structures de données.</p>
+                <div class="evidence-grid">
+                    <img src="assets/images/Algorithme.png" alt="Implémentation d'algorithme optimisé" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                </div>
+
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Sécurisation - Hachage et Injection SQL (AC3)</h4>
+                <p class="evidence-description">Code sécurisé utilisant le hachage BCrypt pour les mots de passe et les requêtes préparées (PDO) pour prévenir les injections SQL.</p>
+                <div class="evidence-grid">
+                    <img src="assets/images/InjectionSQL_Hachage.png" alt="Protection contre injection SQL et hachage de mots de passe" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétence 3 -->
+    <section class="section competency-section">
+        <div class="container">
+            <h2 class="competency-title">Compétence 3 : Administrer des systèmes informatiques</h2>
+            <p class="competency-subtitle">Niveau 2 : Déployer des services dans une architecture réseau</p>
+            
+            <div class="table-container">
+                <table class="competency-table">
+                    <thead>
+                        <tr>
+                            <th>AC</th>
+                            <th class="status-not-acquired">Non Acquis</th>
+                            <th class="status-in-progress">En cours d'Acquisition</th>
+                            <th class="status-acquired">Acquis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="ac-label">AC 1 : Identifier les composants matériels et logiciels d'un système numérique</td>
+                            <td>• Ne comprend pas le modèle Client-Serveur.<br>
+                                • Incapable d'ouvrir une socket réseau.<br>
+                                • Ne connaît pas les adresses IP ou ports.</td>
+                            <td>• Communication synchrone bloquant l'appli.<br>
+                                • <span class="text-orange">Protocole instable (crash sur mauvaise donnée).</span><br>
+                                • Serveur limité à un seul client à la fois.</td>
+                            <td>• <span class="text-green">Protocole applicatif robuste et multitâche.</span><br>
+                                • Implémente des API REST avec codes d'état.<br>
+                                • <span class="text-green">Résilience face aux coupures réseau.</span></td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 2 : Utiliser les fonctionnalités de base d'un système multitâches / multiutilisateurs</td>
+                            <td>• Installe tout "en dur" sur son PC.<br>
+                                • <span class="text-red">Ne sait pas ce qu'est un conteneur.</span><br>
+                                • Confusion entre VM et Conteneur.</td>
+                            <td>• Utilise Docker sans comprendre les fichiers.<br>
+                                • Pas de persistance (données perdues).<br>
+                                • <span class="text-orange">Ne sait pas lier deux conteneurs entre eux.</span></td>
+                            <td>• <span class="text-green">Création autonome de Docker-Compose.</span><br>
+                                • Configuration avancée des réseaux isolés.<br>
+                                • <span class="text-green">Orchestration automatisée d'infra complète.</span></td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 3 : Installer et configurer un système d'exploitation et des outils de développement</td>
+                            <td>• Laisse tous les ports ouverts sans filtrage.<br>
+                                • Utilise des mots de passe par défaut.<br>
+                                • Aucune journalisation (logs) des accès.</td>
+                            <td>• Firewall avec des règles trop permissives.<br>
+                                • <span class="text-orange">Utilisation HTTP simple sans chiffrement.</span><br>
+                                • <span class="text-orange">Ne surveille pas les logs pour les intrusions.</span></td>
+                            <td>• Mise en œuvre du chiffrement SSL/TLS.<br>
+                                • <span class="text-green">Principe du moindre privilège appliqué.</span><br>
+                                • Durcissement (hardening) de la configuration.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="evidence-section">
+                <h3 class="evidence-title">📁 Preuves</h3>
+                
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Communication Client-Serveur (AC1)</h4>
+                <p class="evidence-description">Programmes Java utilisant des Sockets pour la communication réseau entre un client et un serveur, avec gestion des connexions multiples et protocole applicatif robuste.</p>
+                <div class="evidence-grid">
+                    <img src="assets/images/socketClient.png" alt="Code Socket Client" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                    <img src="assets/images/socketServeur.png" alt="Code Socket Serveur" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétence 4 -->
+    <section class="section competency-section" style="background: var(--color-bg-secondary);">
+        <div class="container">
+            <h2 class="competency-title">Compétence 4 : Gérer des données de l'information</h2>
+            <p class="competency-subtitle">Niveau 2 : Optimiser une base de données, interagir avec une application et mettre en œuvre la sécurité</p>
+            
+            <div class="table-container">
+                <table class="competency-table">
+                    <thead>
+                        <tr>
+                            <th>AC</th>
+                            <th class="status-not-acquired">Non Acquis</th>
+                            <th class="status-in-progress">En cours d'Acquisition</th>
+                            <th class="status-acquired">Acquis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="ac-label">AC 1 : Mettre à jour et interroger une base de données relationnelle</td>
+                            <td>• Schéma incohérent (une seule table géante).<br>
+                                • Absence de clés primaires ou étrangères.<br>
+                                • Ne sait pas ce qu'est une jointure SQL.</td>
+                            <td>• Modèle fonctionnel mais lent sur gros volumes.<br>
+                                • <span class="text-orange">Requêtes SQL avec des jointures inutiles.</span><br>
+                                • Présence de redondances entre les tables.</td>
+                            <td>• <span class="text-green">Modèle relationnel optimisé (3NF).</span><br>
+                                • <span class="text-green">Création d'index et vues pour la performance.</span><br>
+                                • Usage de SQL intégré (PDO) sécurisé.</td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 2 : Visualiser des données</td>
+                            <td>• Stocke des données privées sans protection.<br>
+                                • Ne connaît pas l'acronyme RGPD.<br>
+                                • Aucune sauvegarde des données prévue.</td>
+                            <td>• <span class="text-orange">Transactions SQL sur opérations simples.</span><br>
+                                • <span class="text-orange">Droits  d'accès identiques pour tous les profils.</span><br>
+                                • Politique de sauvegarde jamais testée.</td>
+                            <td>• Intégrité via transactions multi-tables.<br>
+                                • Conformité RGPD (anonymisation, registre).<br>
+                                • <span class="text-green">Protection des données au repos et transit.</span></td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 3 : Concevoir une base de données relationnelle à partir d'un cahier des charges</td>
+                            <td>• Affiche les colonnes de base brutes.<br>
+                                • Utilisateur fait les calculs manuellement.<br>
+                                • Aucune option de tri ou de recherche.</td>
+                            <td>• Présentation en listes sans pagination.<br>
+                                • <span class="text-orange">Graphiques simples mais peu lisibles.</span><br>
+                                • <span class="text-orange">Calculs de synthèse faits côté code client.</span></td>
+                            <td>• <span class="text-green">Dashboards interactifs d'aide à la décision.</span><br>
+                                • Requêtes d'agrégation SQL optimisées.<br>
+                                • Visualisation adaptée aux profils métiers.</td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 4 : Hétérogénéité</td>
+                            <td>• Bloqué si le format change.<br>
+                                • Ne sait pas parser un fichier externe.<br>
+                                • Ignore la notion de structure externe.</td>
+                            <td>• <span class="text-orange">Importation avec pertes de caractères.</span><br>
+                                • Échec de fusion de sources (doublons).<br>
+                                • <span class="text-orange">Ne gère pas les valeurs manquantes (null).</span></td>
+                            <td>• Scripts automatisés de nettoyage (ETL).<br>
+                                • <span class="text-green">Croisement SQL / API / Fichiers plats.</span><br>
+                                • Normalisation complète de sources disparates.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="evidence-section">
+                <h3 class="evidence-title">📁 Preuves</h3>
+                
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Modèle relationnel optimisé (AC1)</h4>
+                <p class="evidence-description">Schéma relationnel complet en 3NF (Troisième Forme Normale) avec clés primaires, étrangères, et diagrammes des flux de données pour assurer l'intégrité et la performance.</p>
+                <div class="evidence-grid">
+                    <img src="assets/images/Diagramme_DB.drawio.png" alt="Schéma relationnel de la base de données" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                    <img src="assets/images/Diagramme_FG.png" alt="Diagramme des flux de données" style="border-radius: var(--radius-md); box-shadow: var(--radius-md);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétence 5 -->
+    <section class="section competency-section">
+        <div class="container">
+            <h2 class="competency-title">Compétence 5 : Conduire un projet</h2>
+            <p class="competency-subtitle">Niveau 2 : Appliquer une démarche de suivi de projet en fonction des besoins métiers</p>
+            
+            <div class="table-container">
+                <table class="competency-table">
+                    <thead>
+                        <tr>
+                            <th>AC</th>
+                            <th class="status-not-acquired">Non Acquis</th>
+                            <th class="status-in-progress">En cours d'Acquisition</th>
+                            <th class="status-acquired">Acquis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="ac-label">AC 1 : Appréhender les besoins du client et de l'utilisateur</td>
+                            <td>• Ne sait pas expliquer le métier du client.<br>
+                                • Ignore qui sont les futurs utilisateurs.<br>
+                                • Ne voit pas les enjeux du projet.</td>
+                            <td>• <span class="text-orange">Identifie les étapes sans les exceptions.</span><br>
+                                • Modélisation flux (BPMN) illogique.<br>
+                                • <span class="text-orange">Identifie les acteurs sans leurs rôles.</span></td>
+                            <td>• Cartographie exhaustive des flux (BPMN).<br>
+                                • <span class="text-green">Identification précise des gains de valeur.</span><br>
+                                • Analyse des points critiques organisationnels.</td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 2 : Mettre en place les outils de gestion de projet</td>
+                            <td>• Accepte toute demande sans vérification.<br>
+                                • Aucun écrit après réunion client.<br>
+                                • Ne sait pas ce qu'est un cahier des charges.</td>
+                            <td>• <span class="text-orange">Besoins listés sans distinction d'importance.</span><br>
+                                • Pas de définition de fin de tâche (DoD).<br>
+                                • Absence de scénarios de validation client.</td>
+                            <td>• Cahier des charges structuré et validé.<br>
+                                • <span class="text-green">Spécifications techniques non ambiguës.</span><br>
+                                • <span class="text-green">Référentiel d'exigences partagé et immuable.</span></td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 3 : Identifier les acteurs et les phases d'un cycle de développement</td>
+                            <td>• Se lance sans estimer le temps.<br>
+                                • Pense que tout est faisable en un jour.<br>
+                                • Ignore les coûts logiciels ou serveurs.</td>
+                            <td>• <span class="text-orange">Oublie le temps de test et de doc.</span><br>
+                                • Ignore les licences juridiques des outils.<br>
+                                • <span class="text-orange">Pas d'analyse des risques (départ, panne).</span></td>
+                            <td>• <span class="text-green">Étude de faisabilité multicritères complète.</span><br>
+                                • Solutions alternatives en cas de blocage.<br>
+                                • Calcul réaliste du retour sur investissement.</td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 4 : Suivi</td>
+                            <td>• Ne sait pas répondre à "où en es-tu ?".<br>
+                                • Découvre les retards le jour de livraison.<br>
+                                • Travaille sans aucun outil de pilotage.</td>
+                            <td>• Utilise un Kanban mais sans mise à jour.<br>
+                                • <span class="text-orange">Répartition inégale des tâches en équipe.</span><br>
+                                • <span class="text-orange">Ne sait pas réagir à un retard de tâche.</span></td>
+                            <td>• Pilotage via indicateurs (Gantt, Burndown).<br>
+                                • Ajuste le périmètre pour livrer à temps.<br>
+                                • <span class="text-green">Gestion proactive des ressources et délais.</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="evidence-section">
+                <h3 class="evidence-title">📁 Preuves</h3>
+                
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Analyse des risques - Cahier des charges (AC2 & AC3)</h4>
+                <p class="evidence-description">Document formalisant les besoins du projet avec une analyse des risques complète, permettant d'évaluer la faisabilité technique et économique.</p>
+                <div class="evidence-grid">
+                    <img src="assets/images/AnalyseRisque_CahierDesCharges.png" alt="Analyse des risques - Cahier des charges" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                </div>
+
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Suivi de projet - Burndown Chart (AC4)</h4>
+                <p class="evidence-description">Graphique Burndown montrant l'avancement quotidien du projet selon la méthodologie Agile, avec visualisation de la vélocité de l'équipe.</p>
+                <div class="evidence-grid">
+                    <img src="assets/images/Burndownchart.png" alt="Burndown chart montrant l'avancement du projet" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétence 6 -->
+    <section class="section competency-section" style="background: var(--color-bg-secondary);">
+        <div class="container">
+            <h2 class="competency-title">Compétence 6 : Collaborer au sein d'une équipe</h2>
+            <p class="competency-subtitle">Niveau 2 : Situer son rôle et ses missions au sein d'une équipe informatique</p>
+            
+            <div class="table-container">
+                <table class="competency-table">
+                    <thead>
+                        <tr>
+                            <th>AC</th>
+                            <th class="status-not-acquired">Non Acquis</th>
+                            <th class="status-in-progress">En cours d'Acquisition</th>
+                            <th class="status-acquired">Acquis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="ac-label">AC 1 : Comprendre la diversité, la structure et la dimension de l'informatique dans une organisation</td>
+                            <td>• Ignore la différence ESN, DSI ou Startup.<br>
+                                • Pense que l'informatique est isolée.<br>
+                                • Ne connaît pas les rôles PO ou Scrum.</td>
+                            <td>• <span class="text-orange">Connaît les métiers sans leurs interactions.</span><br>
+                                • Ne perçoit pas la dimension économique.<br>
+                                • Comprend son équipe mais pas son client.</td>
+                            <td>• Analyse fine de la stratégie informatique.<br>
+                                • <span class="text-green">Comprend comment son code crée du gain.</span><br>
+                                • <span class="text-green">Identifie les enjeux politiques internes.</span></td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 2 : Appliquer une démarche pour intégrer une équipe informatique</td>
+                            <td>• Refuse les outils imposés (Git, Slack).<br>
+                                • Travaille seul sans partager.<br>
+                                • Ne respecte pas les horaires collectifs.</td>
+                            <td>• Participe aux rituels de manière passive.<br>
+                                • <span class="text-orange">Utilise Git sans lire le code des autres.</span><br>
+                                • <span class="text-orange">Attend les ordres sans être proactif.</span></td>
+                            <td>• Adoption complète de GitFlow et Scrum.<br>
+                                • Force de proposition sur les méthodes.<br>
+                                • <span class="text-green">Intégration naturelle en Pair Programming.</span></td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 3 : Mobiliser les compétences interpersonnelles pour intégrer une équipe</td>
+                            <td>• Réagit agressivement aux critiques.<br>
+                                • Cache ses erreurs par peur du jugement.<br>
+                                • Ne partage aucune information utile.</td>
+                            <td>• Écoute les feedbacks sans agir dessus.<br>
+                                • <span class="text-orange">Aide les autres seulement si sollicité.</span><br>
+                                • Ne reformule pas pour valider l'accord.</td>
+                            <td>• <span class="text-green">Posture de facilitateur pour les pairs.</span><br>
+                                • Communication bienveillante et constructive.<br>
+                                • <span class="text-green">Pratique l'écoute active et la médiation.</span></td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 4 : Rendre compte de son activité professionnelle</td>
+                            <td>• Rapports illisibles (logs bruts).<br>
+                                • Ne prévient jamais quand il est bloqué.<br>
+                                • Incapable de résumer son travail hebdo.</td>
+                            <td>• <span class="text-orange">Rapports d'activité sans hiérarchie d'info.</span><br>
+                                • <span class="text-orange">Discours trop technique pour le client.</span><br>
+                                • Informe du retard au dernier moment.</td>
+                            <td>• Synthétise les problèmes en points d'action.<br>
+                                • Adaptation parfaite selon l'interlocuteur.<br>
+                                • <span class="text-green">Production de synthèses pro et datées.</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="evidence-section">
+                <h3 class="evidence-title">📁 Preuves</h3>
+                
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">CV en anglais (AC4)</h4>
+                <p class="evidence-description">Curriculum Vitae rédigé en anglais pour démontrer les compétences de communication professionnelle à l'international.</p>
+                <div class="evidence-grid">
+                    <a href="assets/images/CV_ENGLISH.pdf" target="_blank" style="display: block; border: 2px solid var(--color-accent); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-md);">
+                        <embed src="assets/images/CV_ENGLISH.pdf#page=1" type="application/pdf" style="width: 100%; height: 800px; max-width: 600px; margin: 0 auto; display: block;" />
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétence 7 -->
+    <section class="section competency-section" style="background: var(--color-bg-secondary);">
+        <div class="container">
+            <h2 class="competency-title">Compétence 7 : Culture générale</h2>
+            <p class="competency-subtitle">Niveau 2 : Acquérir, développer et exploiter les aptitudes nécessaires à son développement personnel et professionnel</p>
+            
+            <div class="table-container">
+                <table class="competency-table">
+                    <thead>
+                        <tr>
+                            <th>AC</th>
+                            <th class="status-not-acquired">Non Acquis</th>
+                            <th class="status-in-progress">En cours d'Acquisition</th>
+                            <th class="status-acquired">Acquis</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="ac-label">AC 1 : Culture Artistique</td>
+                            <td>• Ne porte pas d'intérêt particulier aux œuvres artistiques ou historiques.</td>
+                            <td>• <span class="text-orange">Identifie les grands artistes et les œuvres principales sans forcément approfondir.</td>
+                            <td>• Concrétise ses connaissances par des visites de musées et complète son savoir via des sites spécialisés ou des livres.</span></td>
+                        </tr>
+                        <tr>
+                            <td class="ac-label">AC 2 : Écri+</td>
+                            <td>• Ne se connecte pas à la plateforme et ne réalise pas les tests de positionnement.</td>
+                            <td>• Réalise des séries d'exercices de manière irrégulière sans forcément prendre le temps d'analyser les corrections.</td>
+                            <td>• <span class="text-green">S'entraîne de façon hebdomadaire en corrigeant ses erreurs et valide un score supérieur à 500 points.</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Evidence Section -->
+            <div class="evidence-section">
+                <h3 class="evidence-title">📁 Preuves</h3>
+                
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Visite de l'exposition Hokusai à Nantes</h4>
+                <div class="evidence-grid">
+                    <img src="assets/images/hokusai1.jpg" alt="Exposition Hokusai - Vue de la galerie" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                    <img src="assets/images/hokusai2.jpg" alt="La Grande Vague de Kanagawa - Hokusai" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                    <img src="assets/images/hokusai3.jpg" alt="Exposition Hokusai - Cascades" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                </div>
+
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Visites culturelles - Musées</h4>
+                <div class="evidence-grid">
+                    <img src="assets/images/noces_cana.jpg" alt="Les Noces de Cana - Véronèse (Musée du Louvre)" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                    <img src="assets/images/tenture_apocalypse2.jpg" alt="La Tenture de l'Apocalypse - Château d'Angers" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                </div>
+
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Score Écri+</h4>
+                <div class="evidence-grid">
+                    <img src="assets/images/ecri_score.jpg" alt="Score Écri+ : 546 points sur 720" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Nolan Savatier. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
