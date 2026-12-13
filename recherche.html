@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La recherche, vue par un futur développeur - Nolan Savatier</title>
+    <meta name="description" content="Infographie : la recherche scientifique en France, la reproductibilité, la relecture par les pairs et ma place dans la recherche.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="recherche.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">Portfolio</a>
+            <button class="burger-menu" id="burgerMenu" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+        <div class="mobile-menu" id="mobileMenu">
+            <ul class="menu-links">
+                <li><a href="index.html" class="menu-link">Accueil</a></li>
+                <li><a href="index.html#about" class="menu-link">À propos</a></li>
+                <li><a href="index.html#experience" class="menu-link">Expériences</a></li>
+                <li><a href="index.html#skills" class="menu-link">Compétences</a></li>
+                <li><a href="index.html#projects" class="menu-link">Projets</a></li>
+                <li><a href="index.html#contact" class="menu-link">Contact</a></li>
+                <li class="menu-divider"></li>
+                <li><a href="but1.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 1</a></li>
+                <li><a href="but2.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 2</a></li>
+                <li><a href="but3.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 3</a></li>
+                <li><a href="recherche.html" class="menu-link but-link">Infographie : la recherche</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main class="ig-page">
+        <article class="ig" aria-labelledby="ig-title">
+
+            <!-- En-tête -->
+            <header class="ig-head">
+                <p class="ig-kicker">Infographie · Initiation à la recherche · BUT 3</p>
+                <h1 id="ig-title">La recherche,<br><span class="gradient-text">vue par un futur développeur</span></h1>
+                <p class="ig-lead">
+                    Produire une connaissance <strong>vérifiée</strong> et <strong>vérifiable</strong> :
+                    ce que j'en ai compris, ce que j'en ai vécu, et la place que je m'y vois.
+                </p>
+            </header>
+
+            <!-- 1. Où -->
+            <section class="ig-block">
+                <div class="ig-num">01</div>
+                <h2 class="ig-h2">Où se fait la recherche en France ?</h2>
+                <div class="ig-places">
+                    <div class="ig-place">
+                        <div class="ig-place-icon">🏛️</div>
+                        <h3>Laboratoires publics</h3>
+                        <p>Universités et organismes (CNRS, Inria…), souvent en unités mixtes. Recherche fondamentale, sur le temps long.</p>
+                    </div>
+                    <div class="ig-place-link" aria-hidden="true">+</div>
+                    <div class="ig-place ig-place--mid">
+                        <div class="ig-place-icon">🤝</div>
+                        <h3>LabCom</h3>
+                        <p>Laboratoire commun entre un labo public et une PME ou ETI, soutenu par l'ANR. Le pont entre la science et le terrain.</p>
+                    </div>
+                    <div class="ig-place-link" aria-hidden="true">+</div>
+                    <div class="ig-place">
+                        <div class="ig-place-icon">🏭</div>
+                        <h3>R&amp;D des grandes entreprises</h3>
+                        <p>Centres de recherche privés, thèses CIFRE, crédit d'impôt recherche. Recherche appliquée, tournée vers le produit.</p>
+                    </div>
+                </div>
+                <div class="ig-axis" aria-label="Du fondamental à l'appliqué">
+                    <span>Fondamental</span><div class="ig-axis-bar"></div><span>Appliqué</span>
+                </div>
+            </section>
+
+            <!-- 2. Cycle -->
+            <section class="ig-block ig-block--split">
+                <div>
+                    <div class="ig-num">02</div>
+                    <h2 class="ig-h2">Le but : une connaissance vérifiable</h2>
+                    <p class="ig-text">
+                        Un résultat n'a de valeur que si <strong>n'importe qui</strong> peut refaire l'expérience
+                        et retrouver la même chose. La recherche n'est pas une ligne droite mais une boucle :
+                        chaque résultat publié devient le point de départ d'une nouvelle question.
+                    </p>
+                    <p class="ig-quote">« Un résultat qu'on ne peut pas reproduire n'est qu'une anecdote. »</p>
+                </div>
+                <figure class="ig-cycle" aria-label="Cycle de la recherche">
+                    <svg viewBox="0 0 360 360" role="img">
+                        <defs>
+                            <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                                <path d="M0 0L10 5L0 10z" fill="#a78bfa"/>
+                            </marker>
+                        </defs>
+                        <circle cx="180" cy="180" r="128" fill="none" stroke="rgba(124,58,237,.25)" stroke-width="2" stroke-dasharray="4 6"/>
+                        <g fill="none" stroke="#7c3aed" stroke-width="2.5" marker-end="url(#arr)">
+                            <path d="M214 56 A128 128 0 0 1 290 112"/>
+                            <path d="M306 160 A128 128 0 0 1 290 248"/>
+                            <path d="M258 284 A128 128 0 0 1 200 306"/>
+                            <path d="M146 304 A128 128 0 0 1 70 248"/>
+                            <path d="M54 200 A128 128 0 0 1 70 112"/>
+                            <path d="M102 76 A128 128 0 0 1 150 54"/>
+                        </g>
+                        <circle cx="180" cy="180" r="62" fill="rgba(124,58,237,.15)" stroke="#7c3aed"/>
+                        <text x="180" y="174" class="c-center">Connaissance</text>
+                        <text x="180" y="194" class="c-center">vérifiable</text>
+                        <g class="c-step">
+                            <text x="180" y="44">1 · Question</text>
+                            <text x="318" y="136">2 · Hypothèse</text>
+                            <text x="318" y="232">3 · Protocole</text>
+                            <text x="230" y="330">4 · Expérience</text>
+                            <text x="96" y="296">5 · Publication</text>
+                            <text x="42" y="182">6 · Relecture</text>
+                            <text x="70" y="90">7 · Reproduction</text>
+                        </g>
+                    </svg>
+                </figure>
+            </section>
+
+            <!-- 3. Reproductibilité + pairs -->
+            <section class="ig-block">
+                <div class="ig-num">03</div>
+                <h2 class="ig-h2">Les deux garde-fous</h2>
+                <div class="ig-two">
+                    <div class="ig-panel">
+                        <h3>🔁 La reproductibilité</h3>
+                        <p class="ig-text">Donner tous les moyens de refaire l'expérience :</p>
+                        <ul class="ig-check">
+                            <li>le protocole, décrit pas à pas</li>
+                            <li>les données utilisées</li>
+                            <li>le code source et les paramètres</li>
+                            <li>les versions des outils</li>
+                            <li>les échecs aussi : un résultat négatif reste un résultat</li>
+                        </ul>
+                        <p class="ig-small">En France : archive ouverte HAL pour les articles, Software Heritage pour le code.</p>
+                    </div>
+                    <div class="ig-panel">
+                        <h3>🔍 La relecture par les pairs</h3>
+                        <ol class="ig-flow">
+                            <li><span>Soumission</span> de l'article à une revue</li>
+                            <li><span>Relecture</span> par des chercheurs du domaine, souvent anonymes</li>
+                            <li><span>Critiques</span> : corrections demandées ou rejet</li>
+                            <li><span>Publication</span> après révision</li>
+                            <li><span>Citations</span> et nouvelles vérifications par la communauté</li>
+                        </ol>
+                        <p class="ig-small">Une boucle vertueuse : chacun vérifie le travail des autres.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Vécu -->
+            <section class="ig-block">
+                <div class="ig-num">04</div>
+                <h2 class="ig-h2">Ce que j'ai vécu</h2>
+                <div class="ig-two">
+                    <div class="ig-panel">
+                        <h3>🧪 Les ateliers d'initiation à la recherche</h3>
+                        <ul class="ig-check">
+                            <li>Lire un article scientifique et en comprendre la structure (introduction, méthode, résultats, discussion)</li>
+                            <li>Faire un état de l'art avant de vouloir « inventer »</li>
+                            <li>Formuler une problématique précise et vérifiable</li>
+                            <li>Citer ses sources et distinguer un fait d'une opinion</li>
+                        </ul>
+                    </div>
+                    <div class="ig-panel ig-panel--accent">
+                        <h3>⛵ Mon stage chez polaRYSE : une démarche de recherche appliquée</h3>
+                        <ol class="ig-steps">
+                            <li><b>Problème</b> Whisper transcrit mal le vocabulaire de la voile</li>
+                            <li><b>Hypothèse</b> un fine-tuning LoRA sur de l'audio métier améliore la transcription</li>
+                            <li><b>Protocole</b> même jeu de test avant / après, mesure du WER, comparaison des SRT</li>
+                            <li><b>Comparaison</b> face à d'autres solutions (Gladia, Groq, OpenAI)</li>
+                            <li><b>Résultat</b> des chiffres mesurés, pas une impression</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. Impressionne -->
+            <section class="ig-block">
+                <div class="ig-num">05</div>
+                <h2 class="ig-h2">Ce qui m'impressionne</h2>
+                <p class="ig-text">Les outils que j'ai utilisés en stage sortent tous directement de publications scientifiques :</p>
+                <div class="ig-papers">
+                    <div class="ig-paper">
+                        <span class="ig-year">2017</span>
+                        <h3>Transformers</h3>
+                        <p>« Attention Is All You Need », Vaswani et al., Google. La base de presque toute l'IA actuelle.</p>
+                    </div>
+                    <div class="ig-paper">
+                        <span class="ig-year">2021</span>
+                        <h3>LoRA</h3>
+                        <p>Hu et al., Microsoft. Adapter un énorme modèle en n'entraînant qu'une infime partie de ses poids.</p>
+                    </div>
+                    <div class="ig-paper">
+                        <span class="ig-year">2022</span>
+                        <h3>Whisper</h3>
+                        <p>Radford et al., OpenAI. Le modèle de reconnaissance vocale que j'ai adapté à la voile.</p>
+                    </div>
+                </div>
+                <p class="ig-text ig-center">
+                    Un article publié peut finir, quelques années plus tard, dans le code d'un stagiaire à Lorient.
+                    Et ces trois exemples viennent de la <strong>R&amp;D d'entreprises</strong>.
+                </p>
+            </section>
+
+            <!-- 6. Moi -->
+            <section class="ig-block">
+                <div class="ig-num">06</div>
+                <h2 class="ig-h2">Et moi, dans tout ça ?</h2>
+                <div class="ig-two">
+                    <div class="ig-panel ig-panel--pro">
+                        <h3>✅ Ce qui me séduit</h3>
+                        <ul class="ig-check">
+                            <li>La rigueur : mesurer plutôt que supposer</li>
+                            <li>Comprendre <em>pourquoi</em> un modèle décide (mon projet perso de détection d'animaux avec EigenCAM)</li>
+                            <li>Contribuer à un savoir partagé et vérifiable</li>
+                        </ul>
+                    </div>
+                    <div class="ig-panel ig-panel--con">
+                        <h3>⚠️ Ce qui me freine</h3>
+                        <ul class="ig-check">
+                            <li>Le temps long : une thèse, c'est trois ans sur un seul sujet</li>
+                            <li>La spécialisation très pointue</li>
+                            <li>J'aime voir rapidement un produit utilisé par de vrais utilisateurs</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="ig-verdict">
+                    <div class="ig-gauge" role="img" aria-label="Ma position : plutôt vers la R&amp;D en entreprise">
+                        <span>Labo public</span>
+                        <div class="ig-gauge-bar"><div class="ig-gauge-dot"></div></div>
+                        <span>R&amp;D en entreprise</span>
+                    </div>
+                    <p>
+                        Ma place : la <strong>R&amp;D appliquée en entreprise</strong>. Garder la démarche scientifique
+                        (hypothèse, protocole, mesure, partage) au service de projets concrets.
+                    </p>
+                </div>
+            </section>
+
+            <footer class="ig-sources">
+                <strong>Sources :</strong> Vaswani et al., <em>Attention Is All You Need</em>, NeurIPS 2017 ·
+                Hu et al., <em>LoRA: Low-Rank Adaptation of Large Language Models</em>, 2021 ·
+                Radford et al., <em>Robust Speech Recognition via Large-Scale Weak Supervision</em>, 2022 ·
+                ANR, programme LabCom · hal.science · softwareheritage.org
+            </footer>
+        </article>
+
+        <div class="ig-back">
+            <a href="index.html#research" class="btn btn-secondary">← Retour au portfolio</a>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Nolan Savatier. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

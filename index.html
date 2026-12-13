@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nolan Savatier - Portfolio</title>
-    <meta name="description" content="Portfolio de Nolan Savatier, étudiant en Bachelor Universitaire de Technologie (BUT) Informatique recherchant un stage de 8 à 12 semaines">
+    <meta name="description" content="Portfolio de Nolan Savatier, étudiant en BUT Informatique 3e année, alternant développeur middleware chez Groupe Gruau, ancien stagiaire développeur IA chez polaRYSE">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,10 +25,13 @@
             <ul class="menu-links">
                 <li><a href="index.html" class="menu-link">Accueil</a></li>
                 <li><a href="#about" class="menu-link">À propos</a></li>
+                <li><a href="#experience" class="menu-link">Expériences</a></li>
                 <li><a href="#skills" class="menu-link">Compétences</a></li>
                 <li><a href="#projects" class="menu-link">Projets</a></li>
+                <li><a href="#research" class="menu-link">Recherche</a></li>
                 <li><a href="#contact" class="menu-link">Contact</a></li>
                 <li class="menu-divider"></li>
+                <li><a href="recherche.html" class="menu-link but-link">Infographie : la recherche</a></li>
                 <li><a href="but1.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 1</a></li>
                 <li><a href="but2.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 2</a></li>
                 <li><a href="but3.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 3</a></li>
@@ -45,20 +48,21 @@
                     <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
                         <path d="M10 2L12.5 7.5L18 8.5L14 13L15 18.5L10 15.5L5 18.5L6 13L2 8.5L7.5 7.5L10 2Z" fill="currentColor"/>
                     </svg>
-                    <span>Recherche de stage</span>
+                    <span>Alternant chez Groupe Gruau</span>
                 </div>
                 <h1 class="hero-title">
                     Bonjour, je suis<br>
                     <span class="gradient-text">Nolan Savatier</span>
                 </h1>
-                <p class="hero-subtitle">Étudiant en Bachelor Universitaire de Technologie (BUT) Informatique - 2ème année (Bac+2)</p>
+                <p class="hero-subtitle">Étudiant en BUT Informatique - 3e année (IUT Laval)</p>
                 <p class="hero-description">
-                    Passionné par le développement web et la programmation, je recherche un stage de 
-                    <strong>8 à 12 semaines</strong> (avril - juin 2026) avec possibilité de prolongement par avenant.
+                    Développeur middleware en <strong>alternance chez Groupe Gruau</strong> (2026 - 2027),
+                    après un stage de <strong>développeur IA chez polaRYSE</strong> : fine-tuning de Whisper, déploiement AWS et serveur MCP.
                 </p>
                 <div class="hero-cta">
                     <a href="#contact" class="btn btn-primary">Me contacter</a>
-                    <a href="#projects" class="btn btn-secondary">Voir mes projets</a>
+                    <a href="#experience" class="btn btn-secondary">Mes expériences</a>
+                    <a href="CV_Nolan_Savatier.pdf" target="_blank" class="btn btn-secondary">Mon CV</a>
                 </div>
             </div>
         </div>
@@ -71,16 +75,78 @@
             <div class="about-content">
                 <div class="about-text">
                     <p>
-                        Actuellement en deuxième année de Bachelor Universitaire de Technologie (BUT) Informatique, je suis animé par une forte curiosité 
-                        pour les technologies web et le développement logiciel. Mon parcours m'a permis d'acquérir 
-                        des compétences solides en programmation, en gestion de projet et en méthodologies de développement.
+                        En troisième année de BUT Informatique à l'IUT de Laval, je suis en alternance au sein de la DSI
+                        du Groupe Gruau, où je développe les flux de données entre les services métier. Avant cela, mon stage
+                        chez polaRYSE m'a plongé dans l'intelligence artificielle appliquée : adapter un modèle de reconnaissance
+                        vocale (Whisper) à un vocabulaire métier, mesurer objectivement ses progrès et le mettre en production.
                     </p>
                     <p>
                         Au-delà de mes études, je maintiens une veille technologique active et travaille sur des projets 
-                        personnels pour continuer à apprendre. Rigoureux, autonome et doté d'un bon esprit d'équipe, 
-                        je cherche à mettre mes compétences au service d'une entreprise dans le cadre d'un stage enrichissant.
+                        personnels (IA, analyse de parties d'échecs, outils web) pour continuer à apprendre. Rigoureux, autonome
+                        et doté d'un bon esprit d'équipe, j'aime autant construire des applications concrètes que comprendre
+                        en profondeur comment et pourquoi elles fonctionnent.
                     </p>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expériences Section -->
+    <section class="section experience" id="experience">
+        <div class="container">
+            <h2 class="section-title">Expériences professionnelles</h2>
+            <div class="timeline">
+                <article class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-type">Alternance</span>
+                            <span class="timeline-date">sept. 2026 - août 2027</span>
+                        </div>
+                        <h3 class="timeline-role">Développeur Middleware</h3>
+                        <p class="timeline-company">Groupe Gruau · DSI · Laval</p>
+                        <ul class="skill-list">
+                            <li>Développement et maintenance des flux de données entre les services métier (Commerce, Production)</li>
+                            <li>Automatisation de l'édition des documents de production et de qualité, imprimés automatiquement avec le dossier de fabrication</li>
+                        </ul>
+                        <div class="project-tags">
+                            <span class="tag-tech">Talend</span>
+                            <span class="tag-tech">Java</span>
+                            <span class="tag-tech">SQL</span>
+                            <span class="tag-tech">Lasernet</span>
+                            <span class="tag-tech">JavaScript</span>
+                            <span class="tag-tech">Python</span>
+                            <span class="tag-tech">WebSocket</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-meta">
+                            <span class="timeline-type">Stage · 3 mois</span>
+                            <span class="timeline-date">avril - juillet 2026</span>
+                        </div>
+                        <h3 class="timeline-role">Développeur IA</h3>
+                        <p class="timeline-company">polaRYSE · Lorient</p>
+                        <ul class="skill-list">
+                            <li>Fine-tuning de Whisper par LoRA pour transcrire l'audio métier (vocabulaire de la voile), déployé sur AWS</li>
+                            <li>Outil d'évaluation des transcriptions : taux d'erreur de mots (WER), comparaison de sous-titres SRT, analyse par LLM (Gladia, Groq, OpenAI)</li>
+                            <li>Serveur MCP permettant de publier des articles depuis Claude Desktop</li>
+                        </ul>
+                        <div class="project-tags">
+                            <span class="tag-tech">Python</span>
+                            <span class="tag-tech">PyTorch</span>
+                            <span class="tag-tech">Hugging Face</span>
+                            <span class="tag-tech">LoRA</span>
+                            <span class="tag-tech">AWS (EC2, SQS)</span>
+                            <span class="tag-tech">FastAPI</span>
+                            <span class="tag-tech">Django</span>
+                            <span class="tag-tech">PostgreSQL</span>
+                            <span class="tag-tech">FastMCP</span>
+                        </div>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
@@ -102,12 +168,14 @@
                     </div>
                     <h3 class="skill-title">Compétences Techniques</h3>
                     <ul class="skill-list">
-                        <li><strong>Langages :</strong> Java, Python, C, PHP, JavaScript, Kotlin</li>
-                        <li><strong>Web :</strong> HTML, CSS, Bootstrap, D.O.M, jQuery, Responsive Design, Accessibilité</li>
-                        <li><strong>Frameworks/CMS/Runtimes :</strong> Symfony, ReactJS, WordPress, Node.js, Express, EJS</li>
-                        <li><strong>Base de données :</strong> SQL (MySQL, PostgreSQL), NoSQL (MongoDB), MCD, MLD</li>
-                        <li><strong>Outils :</strong> Git, Linux, Figma, Eclipse, VSCode, IntelliJ, Docker, Android Studio</li>
-                        <li><strong>Méthodologies :</strong> UML, POO, MVC, Tests unitaires (JUnit)</li>
+                        <li><strong>Langages :</strong> Python, Java, PHP, JavaScript, C, Kotlin</li>
+                        <li><strong>Backend :</strong> FastAPI, Flask, Django, Symfony, Node.js, Express</li>
+                        <li><strong>Frontend :</strong> ReactJS, HTML, CSS, Bootstrap, jQuery, EJS, Responsive Design</li>
+                        <li><strong>IA :</strong> PyTorch, Hugging Face, fine-tuning LoRA (Whisper), évaluation (WER), API LLM, MCP</li>
+                        <li><strong>Intégration / données :</strong> Talend, Lasernet, WebSocket, n8n, API REST</li>
+                        <li><strong>Base de données :</strong> SQL (PostgreSQL, MySQL), NoSQL (MongoDB), MCD, MLD</li>
+                        <li><strong>Cloud / Outils :</strong> AWS (EC2, SQS), Docker, Git, Linux, Figma, VSCode, IntelliJ</li>
+                        <li><strong>Méthodologies :</strong> UML, POO, MVC, tests unitaires (JUnit), Agile / Scrum</li>
                     </ul>
                 </div>
 
@@ -242,15 +310,34 @@
         </div>
     </section>
 
+    <!-- Recherche Section -->
+    <section class="section research-teaser" id="research">
+        <div class="container">
+            <h2 class="section-title">La recherche et moi</h2>
+            <div class="research-teaser-card">
+                <div class="research-teaser-text">
+                    <p>
+                        Une infographie sur ce que j'ai compris de la recherche scientifique : où elle se fait en France,
+                        pourquoi elle doit être <strong>reproductible</strong>, le rôle de la <strong>relecture par les pairs</strong>,
+                        ce que j'ai vécu pendant les ateliers d'initiation et mon stage, et la place que je m'y vois.
+                    </p>
+                    <a href="recherche.html" class="btn btn-primary">Voir l'infographie</a>
+                </div>
+                <div class="research-teaser-loop" aria-hidden="true">
+                    <span>Question</span><span>Hypothèse</span><span>Expérience</span><span>Publication</span><span>Relecture</span><span>Reproduction</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- Contact Section -->
     <section class="section contact" id="contact">
         <div class="container">
             <h2 class="section-title">Contact</h2>
             <div class="contact-content">
                 <p class="contact-intro">
-                    Je suis actuellement à la recherche d'un <strong>stage de 8 à 12 semaines</strong> 
-                    d'avril à juin 2026, avec possibilité de prolongement par avenant. 
-                    N'hésitez pas à me contacter pour échanger !
+                    Actuellement en <strong>alternance chez Groupe Gruau</strong> jusqu'en août 2027.
+                    N'hésitez pas à me contacter pour échanger sur mes projets ou une future opportunité !
                 </p>
                 <div class="contact-grid">
                     <a href="mailto:nolan.savatier@outlook.fr" class="contact-card">
@@ -300,7 +387,7 @@
                         </div>
                         <div class="contact-info">
                             <h3>Localisation</h3>
-                            <p>Lorient / Laval / Nantes</p>
+                            <p>Laval / Lorient / Nantes</p>
                         </div>
                     </div>
                 </div>
