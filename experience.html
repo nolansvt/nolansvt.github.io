@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon expérience en entreprise - Nolan Savatier</title>
+    <meta name="description" content="Ce que j'ai appris en entreprise : stage de développeur IA chez polaRYSE et alternance de développeur middleware chez Groupe Gruau.">
+    <link rel="stylesheet" href="styles.css?v=4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-container" aria-label="Navigation principale">
+            <a href="index.html" class="logo"><span class="logo-mark">NS</span>Nolan Savatier</a>
+            <ul class="nav-links">
+                <li><a href="index.html#parcours">Parcours</a></li>
+                <li><a href="experience.html">Expérience</a></li>
+                <li><a href="index.html#skills">Compétences</a></li>
+                <li><a href="index.html#projects">Projets</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="CV_Nolan_Savatier.pdf" target="_blank" rel="noopener" class="nav-cv">CV</a></li>
+            </ul>
+            <button class="burger-menu" id="burgerMenu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+        <div class="mobile-menu" id="mobileMenu">
+            <ul class="menu-links">
+                <li><a href="index.html#about" class="menu-link">À propos</a></li>
+                <li><a href="index.html#parcours" class="menu-link">Parcours</a></li>
+                <li><a href="experience.html" class="menu-link">Mon expérience en entreprise</a></li>
+                <li><a href="index.html#skills" class="menu-link">Compétences</a></li>
+                <li><a href="index.html#projects" class="menu-link">Projets</a></li>
+                <li><a href="index.html#contact" class="menu-link">Contact</a></li>
+                <li><a href="CV_Nolan_Savatier.pdf" target="_blank" rel="noopener" class="menu-link">Télécharger mon CV</a></li>
+                <li class="menu-divider"></li>
+                <li><a href="but1.html" class="menu-link but-link">Compétences BUT 1</a></li>
+                <li><a href="but2.html" class="menu-link but-link">Compétences BUT 2</a></li>
+                <li><a href="but3.html" class="menu-link but-link">Compétences BUT 3</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <section class="xp-hero">
+            <div class="container">
+                <a href="index.html#parcours" class="xp-back">Retour au portfolio</a>
+                <h1>Ce que j'ai appris en entreprise</h1>
+                <p class="xp-lead">
+                    Deux expériences très différentes. Chez polaRYSE, je partais d'une page blanche pour construire
+                    des outils d'IA. Chez Groupe Gruau, je fais évoluer un système d'information qui fait déjà tourner
+                    des usines. Voici ce que j'y ai fait, et surtout ce que j'en retiens.
+                </p>
+                <div class="xp-switch">
+                    <a href="#polaryse" class="xp-switch-item">
+                        <span class="xp-switch-when">Avril - juillet 2026, stage</span>
+                        <strong>polaRYSE, Lorient</strong>
+                        <span>Développeur IA : transcription audio et outils pour l'équipe</span>
+                    </a>
+                    <a href="#gruau" class="xp-switch-item xp-switch-item--now">
+                        <span class="xp-switch-when">Depuis septembre 2026, alternance</span>
+                        <strong>Groupe Gruau, Laval</strong>
+                        <span>Développeur middleware à la DSI : flux de données et documents de production</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- polaRYSE -->
+        <section class="xp-company" id="polaryse">
+            <div class="container">
+                <header class="xp-company-head">
+                    <p class="xp-company-when">Stage de 3 mois, avril - juillet 2026</p>
+                    <h2>polaRYSE : faire comprendre la voile à une IA</h2>
+                    <p class="xp-context">
+                        polaRYSE produit des vidéos sur la course au large. Pour les sous-titrer, l'entreprise utilisait
+                        la transcription automatique. Le problème : les modèles généralistes ne connaissent pas le
+                        vocabulaire de la voile. Ils entendent « bâbord », « galhauban » ou « IMOCA » et écrivent autre chose,
+                        ce qui oblige à corriger les sous-titres à la main.
+                    </p>
+                </header>
+
+                <div class="xp-pipeline" aria-label="La chaîne de traitement que j'ai construite">
+                    <div class="xp-step"><b>Audio</b><span>débruitage automatique selon le niveau de bruit</span></div>
+                    <div class="xp-step"><b>Transcription</b><span>Whisper adapté par LoRA, comparé à Gladia</span></div>
+                    <div class="xp-step"><b>Correction</b><span>LLM guidé par un glossaire nautique</span></div>
+                    <div class="xp-step"><b>Mesure</b><span>comparaison mot à mot avec des sous-titres de référence</span></div>
+                </div>
+
+                <div class="xp-works">
+                    <article class="xp-work">
+                        <h3>Adapter Whisper au vocabulaire de la voile</h3>
+                        <p>
+                            Plutôt que de réentraîner tout le modèle, j'ai utilisé LoRA : on n'entraîne qu'une petite
+                            partie des poids, ce qui rend l'adaptation possible sans énorme infrastructure. Le modèle
+                            est ensuite exposé par une API FastAPI sur AWS. Les transcriptions longues passent par
+                            une file d'attente SQS et sont traitées en arrière-plan sur EC2, pour ne pas bloquer l'utilisateur.
+                        </p>
+                        <ul class="chips"><li>Python</li><li>Whisper</li><li>LoRA</li><li>FastAPI</li><li>AWS EC2</li><li>AWS SQS</li></ul>
+                    </article>
+                    <article class="xp-work">
+                        <h3>Un outil pour prouver que ça marche</h3>
+                        <p>
+                            Dire « c'est mieux » ne suffit pas. J'ai construit une application qui compare une transcription
+                            à des sous-titres de référence : taux d'erreur de mots (WER), mots remplacés, ajoutés ou oubliés,
+                            et un affichage des différences. Elle teste aussi plusieurs approches : Gladia avec vocabulaire
+                            personnalisé, puis correction par LLM (Groq ou OpenAI) avec un glossaire de termes comme
+                            « spinnaker », « safran » ou « Vendée Globe ».
+                        </p>
+                        <ul class="chips"><li>Gradio</li><li>jiwer</li><li>Gladia</li><li>Groq</li><li>OpenAI</li></ul>
+                        <a class="project-link" href="https://github.com/nolansvt/SRT-Analyzer" target="_blank" rel="noopener">Voir le code de l'outil sur GitHub</a>
+                    </article>
+                    <article class="xp-work">
+                        <h3>Publier sur le blog en parlant à Claude</h3>
+                        <p>
+                            J'ai développé un serveur MCP qui connecte Claude Desktop au blog de l'entreprise : lister,
+                            écrire, modifier, publier ou supprimer un article, ajouter une image de couverture.
+                            Quelqu'un qui ne code pas peut maintenant écrire « publie l'article 4 ». J'ai aussi rédigé
+                            le guide d'installation pour qu'il soit utilisable sans moi.
+                        </p>
+                        <ul class="chips"><li>FastMCP</li><li>Django</li><li>PostgreSQL</li><li>API REST</li></ul>
+                    </article>
+                </div>
+
+                <div class="xp-learned">
+                    <h3>Ce que j'en retiens</h3>
+                    <ol>
+                        <li>
+                            <b>Mesurer avant d'affirmer.</b>
+                            Sans un jeu de test fixe et une métrique, impossible de savoir si une modification améliore
+                            vraiment les résultats. C'est devenu un réflexe : je construis l'outil de mesure avant d'optimiser.
+                        </li>
+                        <li>
+                            <b>Une IA généraliste ne connaît pas votre métier.</b>
+                            La plus grosse marge de progrès venait du vocabulaire spécifique, pas d'un plus gros modèle.
+                        </li>
+                        <li>
+                            <b>Prévoir de changer de fournisseur.</b>
+                            J'ai isolé chaque service d'IA derrière une interface commune : passer de Groq à OpenAI
+                            ne change qu'une ligne de configuration. Utile quand les prix et les modèles évoluent tous les mois.
+                        </li>
+                        <li>
+                            <b>Penser à la personne qui utilisera l'outil.</b>
+                            Un serveur MCP ne sert à rien si personne ne sait l'installer. La documentation fait partie du livrable.
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gruau -->
+        <section class="xp-company xp-company--alt" id="gruau">
+            <div class="container">
+                <header class="xp-company-head">
+                    <p class="xp-company-when">Alternance, septembre 2026 - août 2027</p>
+                    <h2>Groupe Gruau : faire dialoguer les services</h2>
+                    <p class="xp-context">
+                        Groupe Gruau transforme et aménage des véhicules utilitaires. Derrière chaque véhicule,
+                        plusieurs logiciels doivent s'échanger des informations : la commande saisie par le service
+                        Commerce doit arriver correctement à la Production. À la DSI, mon rôle de développeur
+                        middleware est de construire et de maintenir ces échanges.
+                    </p>
+                </header>
+
+                <div class="xp-works xp-works--two">
+                    <article class="xp-work">
+                        <h3>Les flux de données entre Commerce et Production</h3>
+                        <p>
+                            Je développe et maintiens des flux avec Talend : récupérer des données dans un logiciel,
+                            les transformer, puis les envoyer dans un autre. Ces flux tournent en production
+                            tous les jours. Une erreur ne reste pas dans un terminal : elle se voit dans l'atelier.
+                        </p>
+                        <ul class="chips"><li>Talend</li><li>Java</li><li>SQL</li></ul>
+                    </article>
+                    <article class="xp-work">
+                        <h3>Les documents qui s'impriment tout seuls</h3>
+                        <p>
+                            J'automatise l'édition des documents de production et de qualité avec Lasernet : ils sont
+                            générés et imprimés automatiquement avec le dossier de fabrication, au lieu d'être
+                            préparés à la main.
+                        </p>
+                        <ul class="chips"><li>Lasernet</li><li>JavaScript</li><li>Python</li><li>WebSocket</li></ul>
+                    </article>
+                </div>
+
+                <div class="xp-learned">
+                    <h3>Ce que j'en retiens, pour l'instant</h3>
+                    <ol>
+                        <li>
+                            <b>Travailler sur l'existant.</b>
+                            À l'IUT, on part souvent de zéro. En entreprise, il faut d'abord comprendre ce qui tourne
+                            déjà, pourquoi c'est construit ainsi, et le modifier sans rien casser.
+                        </li>
+                        <li>
+                            <b>Comprendre le métier avant le code.</b>
+                            Un flux de données n'a de sens que si je sais ce qu'est une commande, un dossier de fabrication
+                            ou un contrôle qualité pour les personnes qui les utilisent.
+                        </li>
+                        <li>
+                            <b>Les outils d'entreprise.</b>
+                            Talend et Lasernet ne sont pas enseignés en cours. Apprendre un outil professionnel vite,
+                            avec sa documentation et l'aide de l'équipe, fait partie du métier.
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bilan -->
+        <section class="xp-compare">
+            <div class="container">
+                <h2>Deux expériences, deux façons de travailler</h2>
+                <div class="xp-table" role="table" aria-label="Comparaison du stage et de l'alternance">
+                    <div class="xp-row xp-row--head" role="row">
+                        <span role="columnheader"></span>
+                        <span role="columnheader">Stage chez polaRYSE</span>
+                        <span role="columnheader">Alternance chez Gruau</span>
+                    </div>
+                    <div class="xp-row" role="row">
+                        <span role="rowheader">Point de départ</span>
+                        <span role="cell">Une page blanche, un problème à résoudre</span>
+                        <span role="cell">Un système d'information déjà en production</span>
+                    </div>
+                    <div class="xp-row" role="row">
+                        <span role="rowheader">Ma priorité</span>
+                        <span role="cell">Explorer, prototyper, mesurer</span>
+                        <span role="cell">Fiabilité, ne rien casser</span>
+                    </div>
+                    <div class="xp-row" role="row">
+                        <span role="rowheader">Les utilisateurs</span>
+                        <span role="cell">L'équipe qui produit les vidéos et le blog</span>
+                        <span role="cell">Les services Commerce, Production et Qualité</span>
+                    </div>
+                    <div class="xp-row" role="row">
+                        <span role="rowheader">Ce que j'ai appris</span>
+                        <span role="cell">L'IA appliquée, le cloud, l'évaluation</span>
+                        <span role="cell">L'intégration de données, les outils d'entreprise</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Compétences BUT -->
+        <section class="xp-but">
+            <div class="container">
+                <h2>Les compétences du BUT que j'ai mobilisées</h2>
+                <p class="xp-but-intro">Chaque compétence du référentiel, reliée à ce que j'ai réellement fait.</p>
+                <dl class="xp-but-list">
+                    <div><dt>Réaliser</dt><dd>Développer l'API de transcription, l'outil d'évaluation et le serveur MCP ; développer des flux Talend.</dd></div>
+                    <div><dt>Optimiser</dt><dd>Comparer plusieurs approches de transcription avec une métrique objective (WER) pour garder la meilleure.</dd></div>
+                    <div><dt>Administrer</dt><dd>Déployer le modèle sur AWS (EC2, SQS) ; installer le serveur MCP sur les postes de l'équipe.</dd></div>
+                    <div><dt>Gérer les données</dt><dd>Faire circuler et transformer des données entre les logiciels Commerce et Production (SQL, Talend).</dd></div>
+                    <div><dt>Conduire un projet</dt><dd>Partir d'un besoin (sous-titres mal transcrits) et livrer une solution mesurée et documentée.</dd></div>
+                    <div><dt>Collaborer</dt><dd>Travailler avec des personnes non techniques et une équipe DSI ; écrire une documentation que d'autres utilisent.</dd></div>
+                </dl>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Nolan Savatier</p>
+        </div>
+    </footer>
+
+    <script src="script.js?v=4"></script>
+</body>
+</html>

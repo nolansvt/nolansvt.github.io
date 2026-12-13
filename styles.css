@@ -626,3 +626,150 @@ img { max-width: 100%; display: block; }
   .contact-list a, .contact-list div { grid-template-columns: 1fr; gap: 0.15rem; }
   .competency-table th, .competency-table td { padding: 0.6rem; font-size: 0.85rem; }
 }
+
+/* ---------- Page expérience ---------- */
+.xp-hero { padding: calc(var(--header-h) + 3.5rem) 0 4rem; }
+
+.xp-back { display: inline-block; font-weight: 700; color: var(--signal); margin-bottom: 1.5rem; }
+.xp-back::before { content: "\2190\00a0"; }
+.xp-back:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.xp-hero h1 {
+  font-size: clamp(2.4rem, 6.5vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  max-width: 14ch;
+  margin-bottom: 1.5rem;
+}
+
+.xp-lead { max-width: 44rem; font-size: 1.2rem; color: var(--muted); }
+
+.xp-switch { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2.5rem; }
+
+.xp-switch-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 1.25rem 1.4rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--sea);
+  border-radius: var(--radius-md);
+  transition: border-color 150ms ease;
+}
+
+.xp-switch-item--now { border-left-color: var(--signal); }
+.xp-switch-item:hover { border-color: var(--ink); }
+.xp-switch-item strong { font-family: var(--font-heading); font-size: 1.3rem; color: var(--ink); }
+.xp-switch-when { font-size: 0.92rem; font-weight: 600; color: var(--muted); }
+.xp-switch-item > span:last-child { color: var(--muted); }
+
+.xp-company { padding: 5rem 0; border-top: 1px solid var(--line); }
+.xp-company--alt { background: #eef2f8; }
+
+.xp-company-head { max-width: 46rem; margin-bottom: 2.5rem; }
+.xp-company-when { font-weight: 700; color: var(--sea); margin-bottom: 0.4rem; }
+.xp-company--alt .xp-company-when { color: var(--signal); }
+.xp-company-head h2 { font-size: clamp(1.8rem, 4vw, 2.7rem); font-weight: 800; letter-spacing: -0.02em; margin-bottom: 1rem; }
+.xp-context { font-size: 1.15rem; }
+
+.xp-pipeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-bottom: 2.5rem;
+  border: 1.5px solid var(--sea);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.xp-step { padding: 1rem 1.1rem 1rem 1.6rem; position: relative; }
+.xp-step + .xp-step { border-left: 1px dashed rgba(15, 143, 130, 0.4); }
+.xp-step b { display: block; font-family: var(--font-heading); color: var(--ink); font-size: 1.1rem; }
+.xp-step span { font-size: 0.93rem; color: var(--muted); }
+.xp-step::before {
+  content: counter(step);
+  counter-increment: step;
+  position: absolute;
+  left: 0.6rem;
+  top: 1.05rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--sea);
+}
+.xp-pipeline { counter-reset: step; }
+
+.xp-works { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.xp-works--two { grid-template-columns: repeat(2, 1fr); }
+
+.xp-work {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.xp-work h3 { font-size: 1.25rem; font-weight: 700; }
+.xp-work p { color: var(--color-text-secondary); }
+.xp-work .chips { margin-top: auto; }
+
+.xp-learned {
+  margin-top: 2.5rem;
+  padding: 2rem;
+  border-radius: var(--radius-lg);
+  background: var(--ink);
+  color: #c9d2e6;
+}
+
+.xp-learned h3 { color: #fff; font-size: 1.5rem; margin-bottom: 1.25rem; }
+.xp-learned ol { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem 2rem; }
+.xp-learned b { display: block; color: #fff; font-family: var(--font-heading); font-size: 1.12rem; margin-bottom: 0.2rem; }
+
+.xp-compare, .xp-but { padding: 5rem 0; border-top: 1px solid var(--line); }
+.xp-compare h2, .xp-but h2 { font-size: clamp(1.7rem, 3.5vw, 2.4rem); font-weight: 800; margin-bottom: 2rem; letter-spacing: -0.02em; }
+
+.xp-table { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-md); overflow: hidden; }
+.xp-row { display: grid; grid-template-columns: 12rem 1fr 1fr; }
+.xp-row > span { padding: 1rem 1.2rem; }
+.xp-row + .xp-row { border-top: 1px solid var(--line); }
+.xp-row > span + span { border-left: 1px solid var(--line); }
+.xp-row--head { background: #eef2f8; font-family: var(--font-heading); font-weight: 700; color: var(--ink); }
+.xp-row [role="rowheader"] { font-weight: 700; color: var(--ink); }
+
+.xp-but-intro { color: var(--muted); margin: -1.25rem 0 2rem; }
+.xp-but-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.xp-but-list > div { padding: 1.25rem; border-radius: var(--radius-md); background: var(--surface); border: 1px solid var(--line); border-top: 3px solid var(--signal); }
+.xp-but-list dt { font-family: var(--font-heading); font-weight: 700; color: var(--ink); font-size: 1.15rem; margin-bottom: 0.35rem; }
+.xp-but-list dd { color: var(--muted); }
+
+/* Accueil : lien vers la page expérience, compétences utilisées en entreprise */
+.path-more { display: inline-block; margin-top: 0.75rem; font-weight: 700; color: var(--signal); }
+.path-more:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+.skills-legend { display: flex; align-items: center; gap: 0.5rem; color: var(--muted); margin-bottom: 1rem; font-size: 0.95rem; }
+.skills-legend::before, .skills-row .chips li.pro::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--sea);
+}
+.skills-row .chips li.pro { display: inline-flex; align-items: center; gap: 0.4rem; border-color: rgba(15, 143, 130, 0.45); }
+
+@media (max-width: 900px) {
+  .xp-switch, .xp-works, .xp-works--two, .xp-but-list { grid-template-columns: 1fr; }
+  .xp-pipeline { grid-template-columns: 1fr 1fr; }
+  .xp-step:nth-child(3) { border-left: 0; }
+  .xp-step:nth-child(n+3) { border-top: 1px dashed rgba(15, 143, 130, 0.4); }
+  .xp-learned ol { grid-template-columns: 1fr; }
+  .xp-row { grid-template-columns: 1fr 1fr; }
+  .xp-row > span:first-child { grid-column: 1 / -1; background: #f7f9fc; border-bottom: 1px solid var(--line); }
+  .xp-row > span:nth-child(2) { border-left: 0; }
+  .xp-row--head > span:first-child { display: none; }
+  .xp-company, .xp-compare, .xp-but { padding: 3.5rem 0; }
+}

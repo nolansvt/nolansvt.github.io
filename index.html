@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nolan Savatier - Développeur informatique</title>
     <meta name="description" content="Nolan Savatier, développeur informatique en BUT Informatique 3e année à l'IUT de Laval, alternant développeur middleware chez Groupe Gruau.">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=4">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -16,6 +16,7 @@
             <a href="#top" class="logo"><span class="logo-mark">NS</span>Nolan Savatier</a>
             <ul class="nav-links">
                 <li><a href="#parcours">Parcours</a></li>
+                <li><a href="experience.html">Expérience</a></li>
                 <li><a href="#skills">Compétences</a></li>
                 <li><a href="#projects">Projets</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -31,6 +32,7 @@
             <ul class="menu-links">
                 <li><a href="#about" class="menu-link">À propos</a></li>
                 <li><a href="#parcours" class="menu-link">Parcours</a></li>
+                <li><a href="experience.html" class="menu-link">Mon expérience en entreprise</a></li>
                 <li><a href="#skills" class="menu-link">Compétences</a></li>
                 <li><a href="#projects" class="menu-link">Projets</a></li>
                 <li><a href="#contact" class="menu-link">Contact</a></li>
@@ -114,6 +116,7 @@
                         <ul class="chips">
                             <li>Talend</li><li>Java</li><li>SQL</li><li>Lasernet</li><li>JavaScript</li><li>Python</li><li>WebSocket</li>
                         </ul>
+                        <a class="path-more" href="experience.html#gruau">Ce que j'apprends chez Gruau</a>
                     </li>
                     <li class="path-item">
                         <p class="path-date">Avril - juillet 2026</p>
@@ -127,6 +130,7 @@
                         <ul class="chips">
                             <li>Python</li><li>Whisper</li><li>LoRA</li><li>AWS EC2</li><li>AWS SQS</li><li>FastAPI</li><li>Django</li><li>PostgreSQL</li><li>FastMCP</li>
                         </ul>
+                        <a class="path-more" href="experience.html#polaryse">Ce que j'ai appris chez polaRYSE</a>
                     </li>
                     <li class="path-item path-item--school">
                         <p class="path-date">2024 - 2027</p>
@@ -148,15 +152,19 @@
         <section class="block" id="skills">
             <div class="container block-grid">
                 <h2 class="block-title">Compétences</h2>
+                <div>
+                <p class="skills-legend">Utilisé en entreprise, pendant mon stage ou mon alternance</p>
                 <dl class="skills-table">
-                    <div class="skills-row"><dt>Langages</dt><dd><ul class="chips"><li>Python</li><li>Java</li><li>PHP</li><li>JavaScript</li><li>C</li><li>Kotlin</li></ul></dd></div>
-                    <div class="skills-row"><dt>Backend</dt><dd><ul class="chips"><li>FastAPI</li><li>Flask</li><li>Django</li><li>Symfony</li><li>Node.js</li><li>Express</li></ul></dd></div>
+                    <div class="skills-row"><dt>Langages</dt><dd><ul class="chips"><li class="pro">Python</li><li class="pro">Java</li><li>PHP</li><li class="pro">JavaScript</li><li>C</li><li>Kotlin</li></ul></dd></div>
+                    <div class="skills-row"><dt>Backend</dt><dd><ul class="chips"><li class="pro">FastAPI</li><li>Flask</li><li class="pro">Django</li><li>Symfony</li><li>Node.js</li><li>Express</li></ul></dd></div>
                     <div class="skills-row"><dt>Frontend</dt><dd><ul class="chips"><li>ReactJS</li><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>jQuery</li><li>EJS</li></ul></dd></div>
-                    <div class="skills-row"><dt>Bases de données</dt><dd><ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li></ul></dd></div>
-                    <div class="skills-row"><dt>Outils</dt><dd><ul class="chips"><li>Git</li><li>Docker</li><li>Linux</li><li>Figma</li><li>FastMCP</li><li>n8n</li><li>Android Studio</li><li>VSCode</li><li>IntelliJ</li></ul></dd></div>
-                    <div class="skills-row"><dt>Méthodes</dt><dd><ul class="chips"><li>UML</li><li>POO</li><li>MVC</li><li>API REST</li><li>Tests unitaires (JUnit)</li><li>Agile / Scrum</li></ul></dd></div>
+                    <div class="skills-row"><dt>Bases de données</dt><dd><ul class="chips"><li class="pro">PostgreSQL</li><li>MySQL</li><li>MongoDB</li></ul></dd></div>
+                    <div class="skills-row"><dt>Outils</dt><dd><ul class="chips"><li class="pro">Git</li><li>Docker</li><li>Linux</li><li>Figma</li><li class="pro">FastMCP</li><li>n8n</li><li>Android Studio</li><li>VSCode</li><li>IntelliJ</li></ul></dd></div>
+                    <div class="skills-row"><dt>Méthodes</dt><dd><ul class="chips"><li>UML</li><li>POO</li><li>MVC</li><li class="pro">API REST</li><li>Tests unitaires (JUnit)</li><li>Agile / Scrum</li></ul></dd></div>
+                    <div class="skills-row"><dt>Découvert en entreprise</dt><dd><ul class="chips"><li class="pro">Whisper et LoRA</li><li class="pro">AWS (EC2, SQS)</li><li class="pro">Talend</li><li class="pro">Lasernet</li><li class="pro">Gladia, Groq, OpenAI</li><li class="pro">WebSocket</li></ul></dd></div>
                     <div class="skills-row"><dt>Langues</dt><dd><ul class="chips"><li>Français (natif)</li><li>Anglais (C1)</li></ul></dd></div>
                 </dl>
+                </div>
             </div>
         </section>
 
@@ -230,6 +238,6 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=4"></script>
 </body>
 </html>
