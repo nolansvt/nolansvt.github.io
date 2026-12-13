@@ -8,14 +8,21 @@
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Header with Burger Menu -->
     <header class="header">
-        <nav class="nav-container">
-            <a href="index.html" class="logo">Portfolio</a>
-            <button class="burger-menu" id="burgerMenu" aria-label="Menu">
+        <nav class="nav-container" aria-label="Navigation principale">
+            <a href="index.html" class="logo"><span class="logo-mark">NS</span>Nolan Savatier</a>
+            <ul class="nav-links">
+                <li><a href="index.html#parcours">Parcours</a></li>
+                <li><a href="index.html#skills">Compétences</a></li>
+                <li><a href="index.html#projects">Projets</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="CV_Nolan_Savatier.pdf" target="_blank" rel="noopener" class="nav-cv">CV</a></li>
+            </ul>
+            <button class="burger-menu" id="burgerMenu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -23,15 +30,16 @@
         </nav>
         <div class="mobile-menu" id="mobileMenu">
             <ul class="menu-links">
-                <li><a href="index.html" class="menu-link">Accueil</a></li>
                 <li><a href="index.html#about" class="menu-link">À propos</a></li>
+                <li><a href="index.html#parcours" class="menu-link">Parcours</a></li>
                 <li><a href="index.html#skills" class="menu-link">Compétences</a></li>
                 <li><a href="index.html#projects" class="menu-link">Projets</a></li>
                 <li><a href="index.html#contact" class="menu-link">Contact</a></li>
+                <li><a href="CV_Nolan_Savatier.pdf" target="_blank" rel="noopener" class="menu-link">Télécharger mon CV</a></li>
                 <li class="menu-divider"></li>
-                <li><a href="but1.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 1</a></li>
-                <li><a href="but2.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 2</a></li>
-                <li><a href="but3.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 3</a></li>
+                <li><a href="but1.html" class="menu-link but-link">Compétences BUT 1</a></li>
+                <li><a href="but2.html" class="menu-link but-link">Compétences BUT 2</a></li>
+                <li><a href="but3.html" class="menu-link but-link">Compétences BUT 3</a></li>
             </ul>
         </div>
     </header>
@@ -125,13 +133,13 @@
             <div class="evidence-section">
                 <h3 class="evidence-title">📁 Preuves</h3>
                 
-                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Backlog et User Stories (AC1)</h4>
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: var(--font-heading);">Backlog et User Stories (AC1)</h4>
                 <p class="evidence-description">Backlog produit complet listant toutes les fonctionnalités sous forme de User Stories, avec priorisation et critères d'acceptation.</p>
                 <div class="evidence-grid">
                     <img src="assets/images/Backlog.png" alt="Backlog du projet avec User Stories" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
                 </div>
 
-                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Maquettes UI/UX Responsive (AC2)</h4>
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: var(--font-heading);">Maquettes UI/UX Responsive (AC2)</h4>
                 <p class="evidence-description">Maquettes Figma montrant l'interface utilisateur responsive, adaptée aussi bien au desktop qu'au mobile, avec une attention particulière à l'ergonomie.</p>
                 <div class="evidence-grid-fixed">
                     <img src="assets/images/Figma.png" alt="Maquette Figma principale" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
@@ -141,7 +149,7 @@
                     <img src="assets/images/Figma_Pizza2.png" alt="Maquette responsive mobile" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
                 </div>
 
-                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Architecture MVC (AC3)</h4>
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: var(--font-heading);">Architecture MVC (AC3)</h4>
                 <p class="evidence-description">Arborescence du projet suivant le pattern Modèle-Vue-Contrôleur (MVC), garantissant une séparation claire des responsabilités et une maintenabilité optimale.</p>
                 <div class="evidence-grid">
                     <img src="assets/images/Arborescence_MVC.png" alt="Arborescence du projet suivant le pattern MVC" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md); max-width: 300px;">
@@ -222,13 +230,13 @@
             <div class="evidence-section">
                 <h3 class="evidence-title">📁 Preuves</h3>
                 
-                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Algorithme optimisé (AC2)</h4>
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: var(--font-heading);">Algorithme optimisé (AC2)</h4>
                 <p class="evidence-description">Implémentation d'un algorithme complexe optimisé pour réduire la complexité temporelle, avec analyse des performances et choix justifiés des structures de données.</p>
                 <div class="evidence-grid">
                     <img src="assets/images/Algorithme.png" alt="Implémentation d'algorithme optimisé" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
                 </div>
 
-                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Sécurisation - Hachage et Injection SQL (AC3)</h4>
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: var(--font-heading);">Sécurisation - Hachage et Injection SQL (AC3)</h4>
                 <p class="evidence-description">Code sécurisé utilisant le hachage BCrypt pour les mots de passe et les requêtes préparées (PDO) pour prévenir les injections SQL.</p>
                 <div class="evidence-grid">
                     <img src="assets/images/InjectionSQL_Hachage.png" alt="Protection contre injection SQL et hachage de mots de passe" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
@@ -297,7 +305,7 @@
             <div class="evidence-section">
                 <h3 class="evidence-title">📁 Preuves</h3>
                 
-                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Communication Client-Serveur (AC1)</h4>
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: var(--font-heading);">Communication Client-Serveur (AC1)</h4>
                 <p class="evidence-description">Programmes Java utilisant des Sockets pour la communication réseau entre un client et un serveur, avec gestion des connexions multiples et protocole applicatif robuste.</p>
                 <div class="evidence-grid">
                     <img src="assets/images/socketClient.png" alt="Code Socket Client" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
@@ -379,7 +387,7 @@
             <div class="evidence-section">
                 <h3 class="evidence-title">📁 Preuves</h3>
                 
-                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Modèle relationnel optimisé (AC1)</h4>
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: var(--font-heading);">Modèle relationnel optimisé (AC1)</h4>
                 <p class="evidence-description">Schéma relationnel complet en 3NF (Troisième Forme Normale) avec clés primaires, étrangères, et diagrammes des flux de données pour assurer l'intégrité et la performance.</p>
                 <div class="evidence-grid">
                     <img src="assets/images/Diagramme_DB.drawio.png" alt="Schéma relationnel de la base de données" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
@@ -461,13 +469,13 @@
             <div class="evidence-section">
                 <h3 class="evidence-title">📁 Preuves</h3>
                 
-                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Analyse des risques - Cahier des charges (AC2 & AC3)</h4>
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: var(--font-heading);">Analyse des risques - Cahier des charges (AC2 & AC3)</h4>
                 <p class="evidence-description">Document formalisant les besoins du projet avec une analyse des risques complète, permettant d'évaluer la faisabilité technique et économique.</p>
                 <div class="evidence-grid">
                     <img src="assets/images/AnalyseRisque_CahierDesCharges.png" alt="Analyse des risques - Cahier des charges" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
                 </div>
 
-                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Suivi de projet - Burndown Chart (AC4)</h4>
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: var(--font-heading);">Suivi de projet - Burndown Chart (AC4)</h4>
                 <p class="evidence-description">Graphique Burndown montrant l'avancement quotidien du projet selon la méthodologie Agile, avec visualisation de la vélocité de l'équipe.</p>
                 <div class="evidence-grid">
                     <img src="assets/images/Burndownchart.png" alt="Burndown chart montrant l'avancement du projet" style="border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
@@ -548,7 +556,7 @@
             <div class="evidence-section">
                 <h3 class="evidence-title">📁 Preuves</h3>
                 
-                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">CV en anglais (AC4)</h4>
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: var(--font-heading);">CV en anglais (AC4)</h4>
                 <p class="evidence-description">Curriculum Vitae rédigé en anglais pour démontrer les compétences de communication professionnelle à l'international.</p>
                 <div class="evidence-grid">
                     <a href="assets/images/CV_ENGLISH.pdf" target="_blank" style="display: block; border: 2px solid var(--color-accent); border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-md);">
@@ -596,20 +604,20 @@
             <div class="evidence-section">
                 <h3 class="evidence-title">📁 Preuves</h3>
                 
-                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Visite de l'exposition Hokusai à Nantes</h4>
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: var(--font-heading);">Visite de l'exposition Hokusai à Nantes</h4>
                 <div class="evidence-grid">
                     <img src="assets/images/hokusai1.jpg" alt="Exposition Hokusai - Vue de la galerie" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
                     <img src="assets/images/hokusai2.jpg" alt="La Grande Vague de Kanagawa - Hokusai" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
                     <img src="assets/images/hokusai3.jpg" alt="Exposition Hokusai - Cascades" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
                 </div>
 
-                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Visites culturelles - Musées</h4>
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: var(--font-heading);">Visites culturelles - Musées</h4>
                 <div class="evidence-grid">
                     <img src="assets/images/noces_cana.jpg" alt="Les Noces de Cana - Véronèse (Musée du Louvre)" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
                     <img src="assets/images/tenture_apocalypse2.jpg" alt="La Tenture de l'Apocalypse - Château d'Angers" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
                 </div>
 
-                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: 'Outfit', sans-serif;">Score Écri+</h4>
+                <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--color-text-primary); font-family: var(--font-heading);">Score Écri+</h4>
                 <div class="evidence-grid">
                     <img src="assets/images/ecri_score.jpg" alt="Score Écri+ : 546 points sur 720" style="width: 100%; border-radius: var(--radius-md); box-shadow: var(--shadow-md);">
                 </div>
@@ -620,7 +628,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2026 Nolan Savatier. Tous droits réservés.</p>
+            <p>© 2026 Nolan Savatier</p>
         </div>
     </footer>
 

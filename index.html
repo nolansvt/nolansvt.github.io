@@ -3,19 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nolan Savatier - Portfolio</title>
-    <meta name="description" content="Portfolio de Nolan Savatier, étudiant en BUT Informatique 3e année, alternant développeur middleware chez Groupe Gruau, ancien stagiaire développeur IA chez polaRYSE">
+    <title>Nolan Savatier - Développeur informatique</title>
+    <meta name="description" content="Nolan Savatier, développeur informatique en BUT Informatique 3e année à l'IUT de Laval, alternant développeur middleware chez Groupe Gruau.">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-    <!-- Header avec Burger Menu -->
     <header class="header">
-        <nav class="nav-container">
-            <a href="index.html" class="logo">Portfolio</a>
-            <button class="burger-menu" id="burgerMenu" aria-label="Menu">
+        <nav class="nav-container" aria-label="Navigation principale">
+            <a href="#top" class="logo"><span class="logo-mark">NS</span>Nolan Savatier</a>
+            <ul class="nav-links">
+                <li><a href="#parcours">Parcours</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="CV_Nolan_Savatier.pdf" target="_blank" rel="noopener" class="nav-cv">CV</a></li>
+            </ul>
+            <button class="burger-menu" id="burgerMenu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -23,581 +29,206 @@
         </nav>
         <div class="mobile-menu" id="mobileMenu">
             <ul class="menu-links">
-                <li><a href="index.html" class="menu-link">Accueil</a></li>
                 <li><a href="#about" class="menu-link">À propos</a></li>
-                <li><a href="#experience" class="menu-link">Expériences</a></li>
+                <li><a href="#parcours" class="menu-link">Parcours</a></li>
                 <li><a href="#skills" class="menu-link">Compétences</a></li>
                 <li><a href="#projects" class="menu-link">Projets</a></li>
                 <li><a href="#contact" class="menu-link">Contact</a></li>
+                <li><a href="CV_Nolan_Savatier.pdf" target="_blank" rel="noopener" class="menu-link">Télécharger mon CV</a></li>
                 <li class="menu-divider"></li>
-                <li><a href="but1.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 1</a></li>
-                <li><a href="but2.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 2</a></li>
-                <li><a href="but3.html" class="menu-link but-link">Bachelor Universitaire de Technologie (BUT) 3</a></li>
+                <li><a href="but1.html" class="menu-link but-link">Compétences BUT 1</a></li>
+                <li><a href="but2.html" class="menu-link but-link">Compétences BUT 2</a></li>
+                <li><a href="but3.html" class="menu-link but-link">Compétences BUT 3</a></li>
             </ul>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-background"></div>
-        <div class="container">
-            <div class="hero-content">
-                <div class="stage-badge">
-                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                        <path d="M10 2L12.5 7.5L18 8.5L14 13L15 18.5L10 15.5L5 18.5L6 13L2 8.5L7.5 7.5L10 2Z" fill="currentColor"/>
-                    </svg>
-                    <span>Alternant chez Groupe Gruau</span>
-                </div>
-                <h1 class="hero-title">
-                    Bonjour, je suis<br>
-                    <span class="gradient-text">Nolan Savatier</span>
-                </h1>
-                <p class="hero-subtitle">Étudiant en BUT Informatique - 3e année (IUT Laval)</p>
-                <p class="hero-description">
-                    Développeur middleware en <strong>alternance chez Groupe Gruau</strong> (2026 - 2027),
-                    après un stage de <strong>développeur IA chez polaRYSE</strong> : fine-tuning de Whisper, déploiement AWS et serveur MCP.
+    <main>
+        <section class="home-hero" id="top">
+            <div class="container">
+                <p class="home-hero-status">En alternance chez Groupe Gruau jusqu'en août 2027</p>
+                <h1>Nolan<br>Savatier</h1>
+                <p class="home-hero-lead">
+                    <strong>Développeur informatique</strong>, en 3e année de BUT Informatique à l'IUT de Laval.
+                    Je construis des flux de données, des applications web et des outils d'IA.
                 </p>
-                <div class="hero-cta">
-                    <a href="#contact" class="btn btn-primary">Me contacter</a>
-                    <a href="#experience" class="btn btn-secondary">Mes expériences</a>
-                    <a href="CV_Nolan_Savatier.pdf" target="_blank" class="btn btn-secondary">Mon CV</a>
+                <div class="home-hero-cta">
+                    <a href="#parcours" class="btn btn-primary">Voir mon parcours</a>
+                    <a href="CV_Nolan_Savatier.pdf" target="_blank" rel="noopener" class="btn btn-secondary">Télécharger mon CV</a>
+                </div>
+
+                <div class="signal" aria-hidden="true">
+                    <svg viewBox="0 0 1100 120">
+                        <path class="signal-wave" d="M0,60.0 L4,59.9 L8,59.4 L12,58.6 L16,57.9 L20,57.5 L24,57.8 L28,59.1 L32,61.3 L36,64.0 L40,66.8 L44,68.9 L48,69.6 L52,68.3 L56,64.8 L60,59.5 L64,53.3 L68,47.3 L72,42.9 L76,41.2 L80,42.9 L84,48.2 L88,56.4 L92,66.1 L96,75.5 L100,82.8 L104,86.4 L108,85.4 L112,79.6 L116,69.9 L120,58.1 L124,46.3 L128,36.7 L132,31.2 L136,30.8 L140,35.5 L144,44.6 L148,56.3 L152,68.3 L156,78.4 L160,85.0 L164,86.8 L168,83.9 L172,77.0 L176,67.7 L180,57.7 L184,49.0 L188,43.0 L192,40.5 L196,41.6 L200,45.8 L204,51.9 L208,58.5 L212,64.5 L216,68.8 L220,71.0 L224,70.9 L228,69.0 L232,65.9 L236,62.3 L240,59.0 L244,56.5 L248,55.0 L252,54.6 L256,55.1 L260,56.3 L264,57.9 L268,59.7 L272,61.4 L276,62.9 L280,63.9 L284,64.3 L288,64.1 L292,63.1 L296,61.3 L300,59.1 L304,56.6 L308,54.5 L312,53.0 L316,52.7 L320,53.7 L324,56.2 L328,59.7 L332,63.7 L336,67.5 L340,70.2 L344,71.2 L348,70.2 L352,67.2 L356,62.7 L360,57.6 L364,52.7 L368,49.1 L372,47.4 L376,48.0 L380,50.7 L384,55.0 L388,60.0 L392,64.7 L396,68.2 L400,69.9 L404,69.7 L408,67.8 L412,64.8 L416,61.4 L420,58.5 L424,56.5 L428,55.7 L432,56.0 L436,57.1 L440,58.4 L444,59.5 L448,60.0 L452,60.0 L456,60.0 L460,60.0 L464,60.0 L468,60.0 L472,60.0 L476,60.0 L480,60.0 L484,60.0 L488,60.0 L492,60.0 L496,60.0 L500,60.0 L504,60.0 L508,60.0 L512,60.0 L516,60.0 L520,60.0"/>
+                        <path class="signal-flow" d="M520 60 H1092"/>
+                        <circle class="signal-node" cx="660" cy="60" r="8"/>
+                        <circle class="signal-node" cx="800" cy="60" r="8"/>
+                        <circle class="signal-node" cx="940" cy="60" r="8"/>
+                        <circle class="signal-node signal-node--end" cx="1088" cy="60" r="9"/>
+                    </svg>
+                </div>
+                <div class="signal-captions">
+                    <p class="signal-caption"><b>La voix, 2026</b>Stage chez polaRYSE : apprendre à Whisper le vocabulaire de la voile.</p>
+                    <p class="signal-caption signal-caption--right"><b>Les données, 2026 - 2027</b>Alternance chez Groupe Gruau : relier les services Commerce et Production.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section class="section about" id="about">
-        <div class="container">
-            <h2 class="section-title">À propos</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>
-                        En troisième année de BUT Informatique à l'IUT de Laval, je suis en alternance au sein de la DSI
-                        du Groupe Gruau, où je développe les flux de données entre les services métier. Avant cela, mon stage
-                        chez polaRYSE m'a plongé dans l'intelligence artificielle appliquée : adapter un modèle de reconnaissance
-                        vocale (Whisper) à un vocabulaire métier, mesurer objectivement ses progrès et le mettre en production.
-                    </p>
-                    <p>
-                        Au-delà de mes études, je maintiens une veille technologique active et travaille sur des projets 
-                        personnels (IA, analyse de parties d'échecs, outils web) pour continuer à apprendre. Rigoureux, autonome
-                        et doté d'un bon esprit d'équipe, j'aime autant construire des applications concrètes que comprendre
-                        en profondeur comment et pourquoi elles fonctionnent.
-                    </p>
+        <section class="block" id="about">
+            <div class="container block-grid">
+                <h2 class="block-title">À propos</h2>
+                <div>
+                    <div class="prose">
+                        <p>
+                            Je suis en troisième année de BUT Informatique à l'IUT de Laval, en alternance à la DSI du
+                            Groupe Gruau. J'y développe les flux de données entre les services métier et j'automatise
+                            l'édition des documents de production.
+                        </p>
+                        <p>
+                            Avant cela, mon stage chez polaRYSE m'a fait passer du côté de l'IA appliquée : adapter un modèle
+                            de reconnaissance vocale à un vocabulaire métier, mesurer ses progrès et le mettre en production sur AWS.
+                            En dehors des cours, je continue sur des projets personnels, souvent autour de l'IA et des échecs.
+                        </p>
+                    </div>
+                    <dl class="facts">
+                        <div class="fact"><dt>Formation</dt><dd>BUT Informatique, Bac+3</dd></div>
+                        <div class="fact"><dt>Langues</dt><dd>Français natif, anglais C1</dd></div>
+                        <div class="fact"><dt>Mobilité</dt><dd>Permis B, véhiculé</dd></div>
+                    </dl>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Expériences Section -->
-    <section class="section experience" id="experience">
-        <div class="container">
-            <h2 class="section-title">Expériences professionnelles</h2>
-            <div class="timeline">
-                <article class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card">
-                        <div class="timeline-meta">
-                            <span class="timeline-type">Alternance</span>
-                            <span class="timeline-date">sept. 2026 - août 2027</span>
-                        </div>
-                        <h3 class="timeline-role">Développeur Middleware</h3>
-                        <p class="timeline-company">Groupe Gruau · DSI · Laval</p>
-                        <ul class="skill-list">
-                            <li>Développement et maintenance des flux de données entre les services métier (Commerce, Production)</li>
+        <section class="block" id="parcours">
+            <div class="container block-grid">
+                <h2 class="block-title">Parcours<small>Expériences et formation, de la plus récente à la plus ancienne.</small></h2>
+                <ol class="path">
+                    <li class="path-item path-item--now">
+                        <p class="path-date">Sept. 2026 - août 2027</p>
+                        <h3 class="path-role">Alternance, développeur middleware</h3>
+                        <p class="path-org">Groupe Gruau, Laval</p>
+                        <ul class="path-list">
+                            <li>Développement et maintenance des flux de données entre les services métier (Commerce, Production) au sein de la DSI</li>
                             <li>Automatisation de l'édition des documents de production et de qualité, imprimés automatiquement avec le dossier de fabrication</li>
                         </ul>
-                        <div class="project-tags">
-                            <span class="tag-tech">Talend</span>
-                            <span class="tag-tech">Java</span>
-                            <span class="tag-tech">SQL</span>
-                            <span class="tag-tech">Lasernet</span>
-                            <span class="tag-tech">JavaScript</span>
-                            <span class="tag-tech">Python</span>
-                            <span class="tag-tech">WebSocket</span>
-                        </div>
-                    </div>
-                </article>
-                <article class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card">
-                        <div class="timeline-meta">
-                            <span class="timeline-type">Stage · 3 mois</span>
-                            <span class="timeline-date">avril - juillet 2026</span>
-                        </div>
-                        <h3 class="timeline-role">Développeur IA</h3>
-                        <p class="timeline-company">polaRYSE · Lorient</p>
-                        <ul class="skill-list">
-                            <li>Fine-tuning de Whisper par LoRA pour transcrire l'audio métier (vocabulaire de la voile), déployé sur AWS</li>
-                            <li>Outil d'évaluation des transcriptions : taux d'erreur de mots (WER), comparaison de sous-titres SRT, analyse par LLM (Gladia, Groq, OpenAI)</li>
-                            <li>Serveur MCP permettant de publier des articles depuis Claude Desktop</li>
+                        <ul class="chips">
+                            <li>Talend</li><li>Java</li><li>SQL</li><li>Lasernet</li><li>JavaScript</li><li>Python</li><li>WebSocket</li>
                         </ul>
-                        <div class="project-tags">
-                            <span class="tag-tech">Python</span>
-                            <span class="tag-tech">PyTorch</span>
-                            <span class="tag-tech">Hugging Face</span>
-                            <span class="tag-tech">LoRA</span>
-                            <span class="tag-tech">AWS (EC2, SQS)</span>
-                            <span class="tag-tech">FastAPI</span>
-                            <span class="tag-tech">Django</span>
-                            <span class="tag-tech">PostgreSQL</span>
-                            <span class="tag-tech">FastMCP</span>
-                        </div>
-                    </div>
-                </article>
+                    </li>
+                    <li class="path-item">
+                        <p class="path-date">Avril - juillet 2026</p>
+                        <h3 class="path-role">Stage, développeur IA</h3>
+                        <p class="path-org">polaRYSE, Lorient</p>
+                        <ul class="path-list">
+                            <li>Fine-tuning de Whisper via LoRA pour la transcription audio métier, déployé sur AWS</li>
+                            <li>Outil d'évaluation de transcription : WER, comparaison de fichiers SRT, analyse par LLM (Gladia, Groq, OpenAI)</li>
+                            <li>Serveur MCP de publication d'articles via Claude Desktop</li>
+                        </ul>
+                        <ul class="chips">
+                            <li>Python</li><li>Whisper</li><li>LoRA</li><li>AWS EC2</li><li>AWS SQS</li><li>FastAPI</li><li>Django</li><li>PostgreSQL</li><li>FastMCP</li>
+                        </ul>
+                    </li>
+                    <li class="path-item path-item--school">
+                        <p class="path-date">2024 - 2027</p>
+                        <h3 class="path-role">BUT Informatique (Bac+3)</h3>
+                        <p class="path-org">IUT de Laval</p>
+                        <ul class="path-list">
+                            <li>Parcours Réalisation d'applications : conception, développement, validation</li>
+                        </ul>
+                    </li>
+                    <li class="path-item path-item--school">
+                        <p class="path-date">2024</p>
+                        <h3 class="path-role">Baccalauréat général</h3>
+                        <p class="path-org">Spécialités Mathématiques et NSI</p>
+                    </li>
+                </ol>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Compétences Section -->
-    <section class="section skills" id="skills">
-        <div class="container">
-            <h2 class="section-title">Compétences</h2>
-            <div class="skills-grid">
-                <!-- Compétences techniques -->
-                <div class="skill-category">
-                    <div class="skill-icon">
-                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-                            <path d="M20 5L5 12.5V27.5L20 35L35 27.5V12.5L20 5Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M20 20L5 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M20 20V35" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M20 20L35 12.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <h3 class="skill-title">Compétences Techniques</h3>
-                    <ul class="skill-list">
-                        <li><strong>Langages :</strong> Python, Java, PHP, JavaScript, C, Kotlin</li>
-                        <li><strong>Backend :</strong> FastAPI, Flask, Django, Symfony, Node.js, Express</li>
-                        <li><strong>Frontend :</strong> ReactJS, HTML, CSS, Bootstrap, jQuery, EJS, Responsive Design</li>
-                        <li><strong>IA :</strong> PyTorch, Hugging Face, fine-tuning LoRA (Whisper), évaluation (WER), API LLM, MCP</li>
-                        <li><strong>Intégration / données :</strong> Talend, Lasernet, WebSocket, n8n, API REST</li>
-                        <li><strong>Base de données :</strong> SQL (PostgreSQL, MySQL), NoSQL (MongoDB), MCD, MLD</li>
-                        <li><strong>Cloud / Outils :</strong> AWS (EC2, SQS), Docker, Git, Linux, Figma, VSCode, IntelliJ</li>
-                        <li><strong>Méthodologies :</strong> UML, POO, MVC, tests unitaires (JUnit), Agile / Scrum</li>
-                    </ul>
-                </div>
+        <section class="block" id="skills">
+            <div class="container block-grid">
+                <h2 class="block-title">Compétences</h2>
+                <dl class="skills-table">
+                    <div class="skills-row"><dt>Langages</dt><dd><ul class="chips"><li>Python</li><li>Java</li><li>PHP</li><li>JavaScript</li><li>C</li><li>Kotlin</li></ul></dd></div>
+                    <div class="skills-row"><dt>Backend</dt><dd><ul class="chips"><li>FastAPI</li><li>Flask</li><li>Django</li><li>Symfony</li><li>Node.js</li><li>Express</li></ul></dd></div>
+                    <div class="skills-row"><dt>Frontend</dt><dd><ul class="chips"><li>ReactJS</li><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>jQuery</li><li>EJS</li></ul></dd></div>
+                    <div class="skills-row"><dt>Bases de données</dt><dd><ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li></ul></dd></div>
+                    <div class="skills-row"><dt>Outils</dt><dd><ul class="chips"><li>Git</li><li>Docker</li><li>Linux</li><li>Figma</li><li>FastMCP</li><li>n8n</li><li>Android Studio</li><li>VSCode</li><li>IntelliJ</li></ul></dd></div>
+                    <div class="skills-row"><dt>Méthodes</dt><dd><ul class="chips"><li>UML</li><li>POO</li><li>MVC</li><li>API REST</li><li>Tests unitaires (JUnit)</li><li>Agile / Scrum</li></ul></dd></div>
+                    <div class="skills-row"><dt>Langues</dt><dd><ul class="chips"><li>Français (natif)</li><li>Anglais (C1)</li></ul></dd></div>
+                </dl>
+            </div>
+        </section>
 
-                <!-- Compétences organisationnelles -->
-                <div class="skill-category">
-                    <div class="skill-icon">
-                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-                            <rect x="7" y="7" width="26" height="26" rx="2" stroke="currentColor" stroke-width="2"/>
-                            <path d="M7 15H33" stroke="currentColor" stroke-width="2"/>
-                            <path d="M15 7V15" stroke="currentColor" stroke-width="2"/>
-                            <path d="M25 7V15" stroke="currentColor" stroke-width="2"/>
-                        </svg>
-                    </div>
-                    <h3 class="skill-title">Compétences Organisationnelles</h3>
-                    <ul class="skill-list">
-                        <li><strong>Gestion de projet :</strong> Gantt, PERT</li>
-                        <li><strong>Conception :</strong> Rédaction de cahier des charges</li>
-                        <li><strong>Analyse :</strong> Analyse et formalisation des besoins (Ishikawa, AMDEC, QQOQCP)</li>
-                        <li><strong>Méthodologies :</strong> Gestion des risques</li>
-                        <li><strong>Management :</strong> Planification et organisation</li>
-                        <li><strong>Suivi :</strong> Contrôle et reporting</li>
-                        <li><strong>Coordination :</strong> Communication et coordination</li>
-                    </ul>
-                </div>
-
-                <!-- Compétences humaines -->
-                <div class="skill-category">
-                    <div class="skill-icon">
-                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-                            <circle cx="20" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
-                            <path d="M10 33C10 26.3726 14.4772 21 20 21C25.5228 21 30 26.3726 30 33" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                    <h3 class="skill-title">Compétences Humaines</h3>
-                    <ul class="skill-list">
-                        <li>Travail en équipe</li>
-                        <li>Esprit d'analyse et résolution de problèmes</li>
-                        <li>Autonomie</li>
-                        <li>Curiosité et apprentissage continu</li>
-                        <li>Sens de l'organisation</li>
-                        <li>Adaptabilité</li>
-                        <li>Rigueur</li>
-                    </ul>
+        <section class="block" id="projects">
+            <div class="container block-grid">
+                <h2 class="block-title">Projets<small>Projets personnels et universitaires.</small></h2>
+                <div class="projects">
+                    <article class="project project--wide">
+                        <h3>Reconnaissance d'animaux sauvages par IA</h3>
+                        <p>
+                            Interface qui détecte les animaux de la faune africaine dans des images et des vidéos, et montre
+                            sur quelles zones le modèle s'appuie pour décider (EigenCAM). Suivi des animaux d'une image à l'autre avec ByteTrack.
+                        </p>
+                        <div class="project-links"><a class="project-link" href="https://github.com/nolansvt/wildlife-eigencam" target="_blank" rel="noopener">Voir le code sur GitHub</a></div>
+                        <ul class="chips"><li>Python</li><li>YOLOv8</li><li>EigenCAM</li><li>ByteTrack</li><li>Flask</li></ul>
+                    </article>
+                    <article class="project">
+                        <h3>Analyseur de parties d'échecs</h3>
+                        <p>Récupère mes parties Lichess et Chess.com, analyse chaque coup avec Stockfish et explique les erreurs en langage naturel grâce à un LLM.</p>
+                        <div class="project-links"><a class="project-link" href="https://github.com/nolansvt/chess-analyzer" target="_blank" rel="noopener">Voir le code sur GitHub</a></div>
+                        <ul class="chips"><li>Python</li><li>Flask</li><li>Stockfish</li><li>API Lichess / Chess.com</li><li>LLM</li></ul>
+                    </article>
+                    <article class="project">
+                        <h3>Quiz d'anglais adaptatif</h3>
+                        <p>Application d'apprentissage du vocabulaire anglais/français qui fait revenir en priorité les mots les moins maîtrisés. Plusieurs quiz indépendants et import en masse.</p>
+                        <div class="project-links"><a class="project-link" href="https://github.com/nolansvt/Quiz-Smart" target="_blank" rel="noopener">Voir le code sur GitHub</a></div>
+                        <ul class="chips"><li>ReactJS</li><li>Vite</li><li>JavaScript</li></ul>
+                    </article>
+                    <article class="project">
+                        <h3>Morpion et Timeline</h3>
+                        <p>Deux jeux de bureau en JavaFX. Le Morpion se joue à deux ou contre une IA à deux niveaux. Timeline fait replacer dans l'ordre des cartes sur l'histoire de l'informatique, avec decks personnalisables et sauvegarde des parties.</p>
+                        <div class="project-links"><a class="project-link" href="https://github.com/nolansvt/Morpion-java" target="_blank" rel="noopener">Voir le Morpion sur GitHub</a></div>
+                        <ul class="chips"><li>Java</li><li>JavaFX</li><li>Jackson (JSON)</li></ul>
+                    </article>
+                    <article class="project">
+                        <h3>Comparateur d'algorithmes de tri</h3>
+                        <p>Mesure et compare le temps d'exécution de plusieurs algorithmes de tri (tri à bulles, tri rapide, tri fusion…) sur différents jeux de données.</p>
+                        <ul class="chips"><li>Java</li><li>Complexité algorithmique</li></ul>
+                    </article>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Projects Section -->
-    <section class="section projects" id="projects">
-        <div class="container">
-            <h2 class="section-title">Mes Projets</h2>
-            <div class="projects-grid">
-                <!-- Project 1: Gestion de recyclage -->
-                <div class="project-card" data-project="1">
-                    <div class="project-icon">🌱</div>
-                    <h3 class="project-name">Gestion de Recyclage</h3>
-                    <p class="project-short-desc">Application web complète de gestion de recyclage avec suivi de projet</p>
-                    <div class="project-tags">
-                        <span class="tag-tech">PHP</span>
-                        <span class="tag-tech">SQL</span>
-                        <span class="tag-tech">MVC</span>
-                    </div>
-                    <button class="btn-view-project">Voir les détails</button>
-                </div>
-
-                <!-- Project 2: Gestion de musique -->
-                <div class="project-card" data-project="2">
-                    <div class="project-icon">🎵</div>
-                    <h3 class="project-name">Gestion de Musique</h3>
-                    <p class="project-short-desc">Application web de gestion de bibliothèque musicale</p>
-                    <div class="project-tags">
-                        <span class="tag-tech">PHP</span>
-                        <span class="tag-tech">MVC</span>
-                        <span class="tag-tech">SQL</span>
-                    </div>
-                    <button class="btn-view-project">Voir les détails</button>
-                </div>
-
-                <!-- Project 3: Robot Lego EV3 -->
-                <div class="project-card" data-project="3">
-                    <div class="project-icon">🤖</div>
-                    <h3 class="project-name">Robot Lego EV3</h3>
-                    <p class="project-short-desc">Programmation d'un parcours autonome pour robot Lego EV3</p>
-                    <div class="project-tags">
-                        <span class="tag-tech">Java</span>
-                        <span class="tag-tech">Lego EV3</span>
-                        <span class="tag-tech">Capteurs</span>
-                    </div>
-                    <button class="btn-view-project">Voir les détails</button>
-                </div>
-
-                <!-- Project 4: Morpion -->
-                <div class="project-card" data-project="4">
-                    <div class="project-icon">❌</div>
-                    <h3 class="project-name">Morpion</h3>
-                    <p class="project-short-desc">Jeu de Morpion (Tic-Tac-Toe) avec interface graphique JavaFX</p>
-                    <div class="project-tags">
-                        <span class="tag-tech">Java</span>
-                        <span class="tag-tech">JavaFX</span>
-                        <span class="tag-tech">GUI</span>
-                    </div>
-                    <button class="btn-view-project">Voir les détails</button>
-                </div>
-
-                <!-- Project 5: Comparateur d'algorithmes -->
-                <div class="project-card" data-project="5">
-                    <div class="project-icon">📊</div>
-                    <h3 class="project-name">Comparateur d'Algorithmes</h3>
-                    <p class="project-short-desc">Analyse et comparaison de performance d'algorithmes de tri</p>
-                    <div class="project-tags">
-                        <span class="tag-tech">Java</span>
-                        <span class="tag-tech">Algorithmes</span>
-                        <span class="tag-tech">Performance</span>
-                    </div>
-                    <button class="btn-view-project">Voir les détails</button>
-                </div>
-
-                <!-- Project 6: Timeline -->
-                <div class="project-card" data-project="6">
-                    <div class="project-icon">🎲</div>
-                    <h3 class="project-name">Timeline</h3>
-                    <p class="project-short-desc">Jeu Timeline avec interface graphique JavaFX et gestion de decks</p>
-                    <div class="project-tags">
-                        <span class="tag-tech">Java</span>
-                        <span class="tag-tech">JavaFX</span>
-                        <span class="tag-tech">GUI</span>
-                    </div>
-                    <button class="btn-view-project">Voir les détails</button>
-                </div>
+        <section class="block" id="interests">
+            <div class="container block-grid">
+                <h2 class="block-title">En dehors du code</h2>
+                <ul class="interests">
+                    <li><b>Sport</b><span>Athlétisme pendant 4 ans, musculation et volley-ball</span></li>
+                    <li><b>Bénévolat</b><span>Bénévole aux Restos du Cœur</span></li>
+                    <li><b>Échecs</b><span>Pratique régulière, d'où mon analyseur de parties</span></li>
+                </ul>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section class="section contact" id="contact">
-        <div class="container">
-            <h2 class="section-title">Contact</h2>
-            <div class="contact-content">
-                <p class="contact-intro">
-                    Actuellement en <strong>alternance chez Groupe Gruau</strong> jusqu'en août 2027.
-                    N'hésitez pas à me contacter pour échanger sur mes projets ou une future opportunité !
-                </p>
-                <div class="contact-grid">
-                    <a href="mailto:nolan.savatier@outlook.fr" class="contact-card">
-                        <div class="contact-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                <path d="M3 8L10.89 13.26C11.2187 13.4793 11.6049 13.5963 12 13.5963C12.3951 13.5963 12.7813 13.4793 13.11 13.26L21 8M5 19H19C19.5304 19 20.0391 18.7893 20.4142 18.4142C20.7893 18.0391 21 17.5304 21 17V7C21 6.46957 20.7893 5.96086 20.4142 5.58579C20.0391 5.21071 19.5304 5 19 5H5C4.46957 5 3.96086 5.21071 3.58579 5.58579C3.21071 5.96086 3 6.46957 3 7V17C3 17.5304 3.21071 18.0391 3.58579 18.4142C3.96086 18.7893 4.46957 19 5 19Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="contact-info">
-                            <h3>Email</h3>
-                            <p>nolan.savatier@outlook.fr</p>
-                        </div>
-                    </a>
-
-                    <a href="tel:+33784981258" class="contact-card">
-                        <div class="contact-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                <path d="M5 4H9L11 9L8.5 10.5C9.57096 12.6715 11.3285 14.429 13.5 15.5L15 13L20 15V19C20 19.5304 19.7893 20.0391 19.4142 20.4142C19.0391 20.7893 18.5304 21 18 21C14.0993 20.763 10.4202 19.1065 7.65683 16.3432C4.8935 13.5798 3.23705 9.90074 3 6C3 5.46957 3.21071 4.96086 3.58579 4.58579C3.96086 4.21071 4.46957 4 5 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="contact-info">
-                            <h3>Téléphone</h3>
-                            <p>+33 7 84 98 12 58</p>
-                        </div>
-                    </a>
-
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                <path d="M12 16V12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                <path d="M12 8H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="contact-info">
-                            <h3>Mobilité</h3>
-                            <p>Permis B</p>
-                        </div>
-                    </div>
-
-                    <div class="contact-card">
-                        <div class="contact-icon">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                                <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                <path d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <div class="contact-info">
-                            <h3>Localisation</h3>
-                            <p>Laval / Lorient / Nantes</p>
-                        </div>
-                    </div>
-                </div>
+        <section class="block contact-block" id="contact">
+            <div class="container block-grid">
+                <h2 class="block-title">Contact<small>Pour échanger sur un projet ou une future opportunité.</small></h2>
+                <ul class="contact-list">
+                    <li><a href="mailto:nolan.savatier@outlook.fr"><span>E-mail</span><strong>nolan.savatier@outlook.fr</strong></a></li>
+                    <li><a href="tel:+33784981258"><span>Téléphone</span><strong>07 84 98 12 58</strong></a></li>
+                    <li><a href="https://github.com/nolansvt" target="_blank" rel="noopener"><span>GitHub</span><strong>github.com/nolansvt</strong></a></li>
+                    <li><div><span>Basé à</span><strong>Laval</strong></div></li>
+                </ul>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Footer -->
-    <footer class="footer">
+    <footer class="footer footer--dark">
         <div class="container">
-            <p>&copy; 2026 Nolan Savatier. Tous droits réservés.</p>
+            <p>© 2026 Nolan Savatier</p>
         </div>
     </footer>
-
-    <!-- Project Modals -->
-    <div class="modal" id="modal-1">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <button class="modal-close">&times;</button>
-            <h2 class="modal-title">Application Web de Gestion de Recyclage</h2>
-            <div class="modal-body">
-                <p class="modal-description">
-                    Développement complet d'une application web pour la gestion de recyclage, incluant 
-                    la conception de l'interface sur Figma, l'implémentation en PHP suivant le pattern MVC, 
-                    et la gestion de base de données SQL. Le projet comprenait également un suivi de projet 
-                    avec diagrammes de Gantt et PERT.
-                </p>
-                <h3>Technologies utilisées</h3>
-                <div class="modal-tags">
-                    <span class="tag-tech">PHP</span>
-                    <span class="tag-tech">SQL</span>
-                    <span class="tag-tech">MVC</span>
-                    <span class="tag-tech">Figma</span>
-                    <span class="tag-tech">Gantt</span>
-                    <span class="tag-tech">PERT</span>
-                </div>
-                <h3>Compétences développées</h3>
-                <ul class="modal-skills">
-                    <li>Architecture MVC et séparation des préoccupations</li>
-                    <li>Conception et modélisation de base de données</li>
-                    <li>Prototypage d'interface utilisateur</li>
-                    <li>Gestion de projet avec méthodologies agiles</li>
-                </ul>
-                <div class="modal-actions">
-                    <button class="btn btn-primary btn-download" data-project="recyclage">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                            <path d="M10 13L6 9H9V3H11V9H14L10 13Z" fill="currentColor"/>
-                            <path d="M3 15V17H17V15H3Z" fill="currentColor"/>
-                        </svg>
-                        Télécharger le projet
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="modal" id="modal-2">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <button class="modal-close">&times;</button>
-            <h2 class="modal-title">Application Web de Gestion de Musique</h2>
-            <div class="modal-body">
-                <p class="modal-description">
-                    Développement de Musicode, une application web complète permettant aux utilisateurs de gérer leur collection 
-                    musicale personnelle tout en consultant un catalogue commun. Le projet inclut un système complet de gestion 
-                    de compte utilisateur, l'ajout de musiques au catalogue, la création de bibliothèques personnelles avec notation, 
-                    et le tout développé en architecture MVC avec Composer.
-                </p>
-                <h3>Technologies utilisées</h3>
-                <div class="modal-tags">
-                    <span class="tag-tech">PHP</span>
-                    <span class="tag-tech">MVC</span>
-                    <span class="tag-tech">SQL</span>
-                    <span class="tag-tech">Composer</span>
-                    <span class="tag-tech">Sessions</span>
-                    <span class="tag-tech">Figma</span>
-                </div>
-                <h3>Compétences développées</h3>
-                <ul class="modal-skills">
-                    <li>Architecture MVC avec routage et contrôleurs</li>
-                    <li>Gestion de sessions et authentification sécurisée (password_hash/verify)</li>
-                    <li>Base de données relationnelle multi-tables</li>
-                    <li>Sécurisation et validation des données (htmlspecialchars)</li>
-                    <li>Gestion de projet avec Composer et variables d'environnement</li>
-                    <li>Respect de maquettes Figma</li>
-                </ul>
-                <div class="modal-actions">
-                    <button class="btn btn-primary btn-download" data-project="musique">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                            <path d="M10 13L6 9H9V3H11V9H14L10 13Z" fill="currentColor"/>
-                            <path d="M3 15V17H17V15H3Z" fill="currentColor"/>
-                        </svg>
-                        Télécharger le projet
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="modal" id="modal-3">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <button class="modal-close">&times;</button>
-            <h2 class="modal-title">Parcours Autonome Robot Lego EV3</h2>
-            <div class="modal-body">
-                <img src="assets/images/robot_ev3.png" alt="Code du robot Lego EV3" class="modal-image">
-                <p class="modal-description">
-                    Programmation en Java d'un robot Lego EV3 capable de naviguer de manière autonome dans un parcours défini. 
-                    Le projet impliquait l'utilisation de capteurs (couleur, ultrason), la gestion des moteurs et l'implémentation 
-                    d'algorithmes de décision pour permettre au robot de suivre une ligne et détecter des obstacles.
-                </p>
-                <h3>Technologies utilisées</h3>
-                <div class="modal-tags">
-                    <span class="tag-tech">Java</span>
-                    <span class="tag-tech">Lego EV3</span>
-                    <span class="tag-tech">Capteurs</span>
-                </div>
-                <h3>Compétences développées</h3>
-                <ul class="modal-skills">
-                    <li>Programmation Java (sans POO)</li>
-                    <li>Interaction avec des composants matériels (capteurs, moteurs)</li>
-                    <li>Algorithmes de navigation et prise de décision</li>
-                    <li>Tests et débogage en environnement réel</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-
-    <div class="modal" id="modal-4">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <button class="modal-close">&times;</button>
-            <h2 class="modal-title">Jeu Morpion</h2>
-            <div class="modal-body">
-                <div class="modal-image-gallery">
-                    <img src="assets/images/morpion_accueil.png" alt="Écran d'accueil du Morpion" class="modal-image">
-                    <img src="assets/images/morpion_jeu.png" alt="Partie de Morpion en cours" class="modal-image">
-                </div>
-                <p class="modal-description">
-                    Implémentation du jeu classique Morpion (Tic-Tac-Toe) avec interface graphique JavaFX. Le jeu propose 
-                    un mode 2 joueurs et un mode contre l'ordinateur avec deux niveaux de difficulté. Les symboles X et O 
-                    sont personnalisables via des images, et les cases gagnantes s'animent avec des effets visuels. 
-                    Disponible en fichier JAR exécutable.
-                </p>
-                <h3>Technologies utilisées</h3>
-                <div class="modal-tags">
-                    <span class="tag-tech">Java</span>
-                    <span class="tag-tech">JavaFX</span>
-                    <span class="tag-tech">Interface graphique</span>
-                </div>
-                <h3>Compétences développées</h3>
-                <ul class="modal-skills">
-                    <li>Développement d'interfaces graphiques avec JavaFX</li>
-                    <li>Implémentation d'IA avec niveaux de difficulté</li>
-                    <li>Gestion d'images et personnalisation</li>
-                    <li>Animations et effets visuels (clignotement des cases gagnantes)</li>
-                    <li>Export en fichier JAR exécutable</li>
-                </ul>
-                <div class="modal-actions">
-                    <button class="btn btn-primary btn-download" data-project="morpion">
-                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                            <path d="M10 13L6 9H9V3H11V9H14L10 13Z" fill="currentColor"/>
-                            <path d="M3 15V17H17V15H3Z" fill="currentColor"/>
-                        </svg>
-                        Télécharger le projet
-                    </button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="modal" id="modal-5">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <button class="modal-close">&times;</button>
-            <h2 class="modal-title">Comparateur d'Algorithmes de Tri</h2>
-            <div class="modal-body">
-                <img src="assets/images/comparateur.png" alt="Code du comparateur d'algorithmes" class="modal-image">
-                <p class="modal-description">
-                    Développement d'une application Java permettant de comparer les performances de différents 
-                    algorithmes de tri (bubble sort, quick sort, merge sort, etc.). L'application mesure le temps 
-                    d'exécution et la complexité de chaque algorithme sur différents jeux de données.
-                </p>
-                <h3>Technologies utilisées</h3>
-                <div class="modal-tags">
-                    <span class="tag-tech">Java</span>
-                    <span class="tag-tech">Analyse d'algorithmes</span>
-                </div>
-                <h3>Compétences développées</h3>
-                <ul class="modal-skills">
-                    <li>Implémentation d'algorithmes de tri classiques</li>
-                    <li>Analyse de complexité algorithmique (Big O notation)</li>
-                    <li>Mesure et comparaison de performances</li>
-                    <li>Optimisation et choix d'algorithmes appropriés</li>
-                </ul>
-            </div>
-        </div>
-    </div>
-
-    <div class="modal" id="modal-6">
-        <div class="modal-overlay"></div>
-        <div class="modal-content">
-            <button class="modal-close">&times;</button>
-            <h2 class="modal-title">Jeu Timeline</h2>
-            <div class="modal-body">
-                <img src="assets/images/timeline.png" alt="Interface du jeu Timeline" class="modal-image">
-                <p class="modal-description">
-                    Adaptation du jeu Timeline en application desktop JavaFX pour 1 ou 2 joueurs. Le jeu propose des decks 
-                    de cartes éducatives sur l'histoire de l'informatique (langages, frameworks, grands noms) que les joueurs 
-                    doivent placer chronologiquement. Fonctionnalités complètes : création et gestion de decks personnalisés, 
-                    sauvegarde/reprise de parties, système de temps limite configurable, et persistance des données via JSON 
-                    et sérialisation binaire.
-                </p>
-                <h3>Technologies utilisées</h3>
-                <div class="modal-tags">
-                    <span class="tag-tech">Java</span>
-                    <span class="tag-tech">JavaFX</span>
-                    <span class="tag-tech">Jackson (JSON)</span>
-                    <span class="tag-tech">Sérialisation</span>
-                </div>
-                <h3>Compétences développées</h3>
-                <ul class="modal-skills">
-                    <li>Développement d'interfaces graphiques avec JavaFX et maquettage</li>
-                    <li>Parsage et gestion de fichiers JSON avec Jackson</li>
-                    <li>Persistance de données par sérialisation/désérialisation binaire</li>
-                    <li>Gestion de decks personnalisables (CRUD de cartes)</li>
-                    <li>Logique de jeu chronologique avec feedback immédiat</li>
-                    <li>UX intuitive avec guidage et amélioration continue</li>
-                </ul>
-            </div>
-        </div>
-    </div>
 
     <script src="script.js"></script>
 </body>
