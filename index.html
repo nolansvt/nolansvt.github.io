@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nolan Savatier - Développeur informatique</title>
     <meta name="description" content="Nolan Savatier, développeur informatique en BUT Informatique 3e année à l'IUT de Laval, alternant développeur middleware chez Groupe Gruau.">
-    <link rel="stylesheet" href="styles.css?v=4">
+    <link rel="stylesheet" href="styles.css?v=5">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
@@ -46,32 +46,78 @@
     </header>
 
     <main>
-        <section class="home-hero" id="top">
-            <div class="container">
-                <p class="home-hero-status">En alternance chez Groupe Gruau jusqu'en août 2027</p>
-                <h1>Nolan<br>Savatier</h1>
-                <p class="home-hero-lead">
-                    <strong>Développeur informatique</strong>, en 3e année de BUT Informatique à l'IUT de Laval.
-                    Je construis des flux de données, des applications web et des outils d'IA.
-                </p>
-                <div class="home-hero-cta">
-                    <a href="#parcours" class="btn btn-primary">Voir mon parcours</a>
-                    <a href="CV_Nolan_Savatier.pdf" target="_blank" rel="noopener" class="btn btn-secondary">Télécharger mon CV</a>
+        <section class="chess-hero" id="top" aria-label="Présentation sur un échiquier">
+            <div class="chess-layout">
+                <div class="chess-side">
+                    <div class="chess-cards" aria-live="polite">
+                        <article class="chess-card" id="piece-king" data-type="king" data-square="e1">
+                            <p class="chess-piece-name"><span aria-hidden="true">♚</span> Le Roi : qui je suis</p>
+                            <h1>Nolan Savatier</h1>
+                            <p>Développeur informatique, en 3e année de BUT Informatique à l'IUT de Laval. En alternance chez Groupe Gruau jusqu'en août 2027.</p>
+                            <div class="chess-card-links">
+                                <a class="btn btn-primary" href="CV_Nolan_Savatier.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
+                                <a class="btn btn-secondary" href="#about">En savoir plus</a>
+                            </div>
+                        </article>
+                        <article class="chess-card" id="piece-rook" data-type="rook" data-square="a1" hidden>
+                            <p class="chess-piece-name"><span aria-hidden="true">♜</span> La Tour : mon parcours</p>
+                            <h2>Des bases solides</h2>
+                            <ul class="chess-list">
+                                <li><b>2026 - 2027</b> Alternance chez Groupe Gruau, Laval</li>
+                                <li><b>2026</b> Stage de développeur IA chez polaRYSE, Lorient</li>
+                                <li><b>2024 - 2027</b> BUT Informatique, IUT de Laval</li>
+                            </ul>
+                            <div class="chess-card-links"><a class="btn btn-secondary" href="#parcours">Voir mon parcours</a></div>
+                        </article>
+                        <article class="chess-card" id="piece-knight" data-type="knight" data-square="c3" hidden>
+                            <p class="chess-piece-name"><span aria-hidden="true">♞</span> Le Cavalier : l'entreprise</p>
+                            <h2>Apprendre à sauter les obstacles</h2>
+                            <p>Le cavalier est la seule pièce qui passe par-dessus les autres. En entreprise, j'ai appris à contourner les difficultés : adapter une IA au vocabulaire de la voile chez polaRYSE, faire dialoguer les logiciels de Gruau.</p>
+                            <div class="chess-card-links"><a class="btn btn-secondary" href="experience.html">Ce que j'ai appris en entreprise</a></div>
+                        </article>
+                        <article class="chess-card" id="piece-queen" data-type="queen" data-square="d1" hidden>
+                            <p class="chess-piece-name"><span aria-hidden="true">♛</span> La Dame : mes compétences</p>
+                            <h2>La pièce qui va partout</h2>
+                            <p>Comme la dame, j'aime pouvoir aller dans toutes les directions : du backend au frontend, des bases de données à l'IA.</p>
+                            <ul class="chips"><li>Python</li><li>Java</li><li>JavaScript</li><li>FastAPI</li><li>Django</li><li>React</li><li>SQL</li><li>AWS</li></ul>
+                            <div class="chess-card-links"><a class="btn btn-secondary" href="#skills">Toutes mes compétences</a></div>
+                        </article>
+                        <article class="chess-card" id="piece-bishop" data-type="bishop" data-square="f4" hidden>
+                            <p class="chess-piece-name"><span aria-hidden="true">♝</span> Le Fou : mes projets</p>
+                            <h2>Des projets en diagonale</h2>
+                            <p>Le fou avance de biais. Mes projets personnels aussi : ils partent souvent d'une passion plutôt que d'un cours.</p>
+                            <ul class="chess-list">
+                                <li>Une IA qui reconnaît les animaux sauvages et montre pourquoi</li>
+                                <li>Un analyseur de mes parties d'échecs avec Stockfish</li>
+                                <li>Un quiz d'anglais qui s'adapte à mes erreurs</li>
+                            </ul>
+                            <div class="chess-card-links"><a class="btn btn-secondary" href="#projects">Voir mes projets</a></div>
+                        </article>
+                        <article class="chess-card" id="piece-pawn" data-type="pawn" data-square="e4" hidden>
+                            <p class="chess-piece-name"><span aria-hidden="true">♟</span> Le Pion : en dehors du code</p>
+                            <h2>Avancer case par case</h2>
+                            <p>Un pion qui avance assez loin peut devenir une dame. En dehors du code : 4 ans d'athlétisme, du volley, du bénévolat aux Restos du Cœur, et beaucoup de parties d'échecs.</p>
+                            <div class="chess-card-links"><a class="btn btn-secondary" href="#interests">En dehors du code</a></div>
+                        </article>
+                    </div>
+
+                    <div class="chess-controls">
+                        <button type="button" class="chess-arrow" id="chessPrev">Pièce précédente</button>
+                        <ol class="chess-dots" aria-label="Choisir une pièce">
+                            <li><button type="button" data-index="0" aria-label="Le Roi : qui je suis">♚</button></li>
+                            <li><button type="button" data-index="1" aria-label="La Tour : mon parcours">♜</button></li>
+                            <li><button type="button" data-index="2" aria-label="Le Cavalier : l'entreprise">♞</button></li>
+                            <li><button type="button" data-index="3" aria-label="La Dame : mes compétences">♛</button></li>
+                            <li><button type="button" data-index="4" aria-label="Le Fou : mes projets">♝</button></li>
+                            <li><button type="button" data-index="5" aria-label="Le Pion : en dehors du code">♟</button></li>
+                        </ol>
+                        <button type="button" class="chess-arrow chess-arrow--next" id="chessNext">Pièce suivante</button>
+                    </div>
+                    <p class="chess-help"><span id="chessCount">1 / 6</span>. Cliquez sur une pièce ou utilisez les flèches du clavier. <a href="#about">Voir tout le portfolio</a></p>
                 </div>
 
-                <div class="signal" aria-hidden="true">
-                    <svg viewBox="0 0 1100 120">
-                        <path class="signal-wave" d="M0,60.0 L4,59.9 L8,59.4 L12,58.6 L16,57.9 L20,57.5 L24,57.8 L28,59.1 L32,61.3 L36,64.0 L40,66.8 L44,68.9 L48,69.6 L52,68.3 L56,64.8 L60,59.5 L64,53.3 L68,47.3 L72,42.9 L76,41.2 L80,42.9 L84,48.2 L88,56.4 L92,66.1 L96,75.5 L100,82.8 L104,86.4 L108,85.4 L112,79.6 L116,69.9 L120,58.1 L124,46.3 L128,36.7 L132,31.2 L136,30.8 L140,35.5 L144,44.6 L148,56.3 L152,68.3 L156,78.4 L160,85.0 L164,86.8 L168,83.9 L172,77.0 L176,67.7 L180,57.7 L184,49.0 L188,43.0 L192,40.5 L196,41.6 L200,45.8 L204,51.9 L208,58.5 L212,64.5 L216,68.8 L220,71.0 L224,70.9 L228,69.0 L232,65.9 L236,62.3 L240,59.0 L244,56.5 L248,55.0 L252,54.6 L256,55.1 L260,56.3 L264,57.9 L268,59.7 L272,61.4 L276,62.9 L280,63.9 L284,64.3 L288,64.1 L292,63.1 L296,61.3 L300,59.1 L304,56.6 L308,54.5 L312,53.0 L316,52.7 L320,53.7 L324,56.2 L328,59.7 L332,63.7 L336,67.5 L340,70.2 L344,71.2 L348,70.2 L352,67.2 L356,62.7 L360,57.6 L364,52.7 L368,49.1 L372,47.4 L376,48.0 L380,50.7 L384,55.0 L388,60.0 L392,64.7 L396,68.2 L400,69.9 L404,69.7 L408,67.8 L412,64.8 L416,61.4 L420,58.5 L424,56.5 L428,55.7 L432,56.0 L436,57.1 L440,58.4 L444,59.5 L448,60.0 L452,60.0 L456,60.0 L460,60.0 L464,60.0 L468,60.0 L472,60.0 L476,60.0 L480,60.0 L484,60.0 L488,60.0 L492,60.0 L496,60.0 L500,60.0 L504,60.0 L508,60.0 L512,60.0 L516,60.0 L520,60.0"/>
-                        <path class="signal-flow" d="M520 60 H1092"/>
-                        <circle class="signal-node" cx="660" cy="60" r="8"/>
-                        <circle class="signal-node" cx="800" cy="60" r="8"/>
-                        <circle class="signal-node" cx="940" cy="60" r="8"/>
-                        <circle class="signal-node signal-node--end" cx="1088" cy="60" r="9"/>
-                    </svg>
-                </div>
-                <div class="signal-captions">
-                    <p class="signal-caption"><b>La voix, 2026</b>Stage chez polaRYSE : apprendre à Whisper le vocabulaire de la voile.</p>
-                    <p class="signal-caption signal-caption--right"><b>Les données, 2026 - 2027</b>Alternance chez Groupe Gruau : relier les services Commerce et Production.</p>
+                <div class="chess-stage" id="chessStage">
+                    <canvas id="chessCanvas" aria-hidden="true"></canvas>
                 </div>
             </div>
         </section>
@@ -238,6 +284,8 @@
         </div>
     </footer>
 
-    <script src="script.js?v=4"></script>
+    <script src="script.js?v=5"></script>
+    <script src="chess-ui.js?v=5"></script>
+    <script type="module" src="chess-scene.js?v=5"></script>
 </body>
 </html>
